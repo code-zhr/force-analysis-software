@@ -1,0 +1,14 @@
+test_all_empty (test_fusion_prototype.FusionPrototypeTests.test_all_empty) ... ok
+test_conflict_is_not_silently_chosen (test_fusion_prototype.FusionPrototypeTests.test_conflict_is_not_silently_chosen) ... ok
+test_exact_agreement (test_fusion_prototype.FusionPrototypeTests.test_exact_agreement) ... ok
+test_false_positive_conflict_is_not_auto_merged (test_fusion_prototype.FusionPrototypeTests.test_false_positive_conflict_is_not_auto_merged) ... ok
+test_formula_partial_is_not_exact (test_fusion_prototype.FusionPrototypeTests.test_formula_partial_is_not_exact) ... ok
+test_single_engine_is_review (test_fusion_prototype.FusionPrototypeTests.test_single_engine_is_review) ... ok
+test_spatial_match (test_fusion_prototype.FusionPrototypeTests.test_spatial_match) ... ok
+test_subscript_and_exponent_difference_is_partial (test_fusion_prototype.FusionPrototypeTests.test_subscript_and_exponent_difference_is_partial) ... ok
+test_third_engine_resolves_conflict (test_fusion_prototype.FusionPrototypeTests.test_third_engine_resolves_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.001s
+
+OK

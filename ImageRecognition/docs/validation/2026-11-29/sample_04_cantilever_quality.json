@@ -1,0 +1,106 @@
+{
+    "actual": {
+        "loads": [
+            {
+                "application_node_id": null,
+                "direction": "down",
+                "kind": "distributed_load_candidate",
+                "magnitude_expression": "q",
+                "member_ids": [
+                    "MB1"
+                ],
+                "moment_sense": "unknown"
+            },
+            {
+                "application_node_id": "N3",
+                "direction": "unknown",
+                "kind": "couple_candidate",
+                "magnitude_expression": "q*a^2",
+                "member_ids": [
+                    "MB2"
+                ],
+                "moment_sense": "counterclockwise_candidate"
+            }
+        ],
+        "members": [
+            {
+                "symbolic_length": "2*a"
+            },
+            {
+                "symbolic_length": "a"
+            }
+        ],
+        "nodes": [
+            {
+                "label": "A"
+            },
+            {
+                "label": "C"
+            },
+            {
+                "label": "B"
+            }
+        ],
+        "supports": [
+            {
+                "node_id": "N1",
+                "type": "fixed_end_candidate"
+            }
+        ]
+    },
+    "annotation_status": "provisional_visual_review_requires_owner_confirmation",
+    "expected": {
+        "loads": [
+            {
+                "application_node_id": null,
+                "direction": "down",
+                "kind": "distributed_load_candidate",
+                "magnitude_expression": "q",
+                "member_ids": [
+                    "MB1"
+                ],
+                "moment_sense": "unknown"
+            },
+            {
+                "application_node_id": "N3",
+                "direction": "unknown",
+                "kind": "couple_candidate",
+                "magnitude_expression": "q*a^2",
+                "member_ids": [
+                    "MB2"
+                ],
+                "moment_sense": "counterclockwise_candidate"
+            }
+        ],
+        "members": [
+            {
+                "symbolic_length": "2*a"
+            },
+            {
+                "symbolic_length": "a"
+            }
+        ],
+        "nodes": [
+            {
+                "label": "A"
+            },
+            {
+                "label": "C"
+            },
+            {
+                "label": "B"
+            }
+        ],
+        "supports": [
+            {
+                "node_id": "N1",
+                "type": "fixed_end_candidate"
+            }
+        ]
+    },
+    "gate_passed": true,
+    "known_defects": [
+    ],
+    "unexpected_mismatches": [
+    ]
+}

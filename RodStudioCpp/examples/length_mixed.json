@@ -1,0 +1,61 @@
+{
+    "forceUnits": "kN",
+    "lengthParameter": "a",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": "-F",
+            "id": "P1",
+            "memberId": "M1",
+            "t": 0.5,
+            "type": "point"
+        },
+        {
+            "end": 1,
+            "id": "Q2",
+            "memberId": "M1",
+            "qx": 0,
+            "qy": "-q",
+            "start": 0,
+            "type": "uniform"
+        },
+        {
+            "id": "C3",
+            "memberId": "M1",
+            "mz": "q*a^2",
+            "splitSide": "start",
+            "t": 0.3333333333333333,
+            "type": "moment"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        }
+    ],
+    "name": "符号杆长：4*a 梁受混合荷载",
+    "nextLoad": 4,
+    "nextMember": 2,
+    "nextNode": 3,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "pin",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N2",
+            "support": "roller",
+            "x": 4,
+            "y": 0
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 5
+}

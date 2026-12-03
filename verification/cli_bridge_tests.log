@@ -1,0 +1,10 @@
+test_external_evidence_cannot_be_overwritten (__main__.CliBridgeTests.test_external_evidence_cannot_be_overwritten) ... ok
+test_external_ocr_enters_real_geometry_pipeline_without_promoting_disputes (__main__.CliBridgeTests.test_external_ocr_enters_real_geometry_pipeline_without_promoting_disputes) ... ok
+test_invalid_boxes_fail_before_writing_output (__main__.CliBridgeTests.test_invalid_boxes_fail_before_writing_output) ... ok
+test_wrong_dimensions_cannot_be_reused (__main__.CliBridgeTests.test_wrong_dimensions_cannot_be_reused) ... ok
+test_wrong_image_hash_cannot_be_reused (__main__.CliBridgeTests.test_wrong_image_hash_cannot_be_reused) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.589s
+
+OK

@@ -1,0 +1,919 @@
+{
+    "candidate_intersection_count": 12,
+    "candidate_intersections": [
+        {
+            "id": "I1",
+            "line_ids": [
+                "L1",
+                "L5"
+            ],
+            "x": 127.5,
+            "y": 71
+        },
+        {
+            "id": "I2",
+            "line_ids": [
+                "L1",
+                "L7"
+            ],
+            "x": 240,
+            "y": 71
+        },
+        {
+            "id": "I3",
+            "line_ids": [
+                "L1",
+                "L17"
+            ],
+            "x": 183.53750610351562,
+            "y": 71
+        },
+        {
+            "id": "I4",
+            "line_ids": [
+                "L2",
+                "L5"
+            ],
+            "x": 127.5,
+            "y": 105.05355072021484
+        },
+        {
+            "id": "I5",
+            "line_ids": [
+                "L2",
+                "L12"
+            ],
+            "x": 184.02658081054688,
+            "y": 104.9273910522461
+        },
+        {
+            "id": "I6",
+            "line_ids": [
+                "L2",
+                "L13"
+            ],
+            "x": 240.25,
+            "y": 104.8019027709961
+        },
+        {
+            "id": "I7",
+            "line_ids": [
+                "L2",
+                "L14"
+            ],
+            "x": 71.25,
+            "y": 105.17909240722656
+        },
+        {
+            "id": "I8",
+            "line_ids": [
+                "L3",
+                "L20"
+            ],
+            "x": 191.5,
+            "y": 51.25
+        },
+        {
+            "id": "I9",
+            "line_ids": [
+                "L3",
+                "L22"
+            ],
+            "x": 211.25,
+            "y": 51.25
+        },
+        {
+            "id": "I10",
+            "line_ids": [
+                "L8",
+                "L12",
+                "L19"
+            ],
+            "x": 183.66773986816406,
+            "y": 88.80349731445312
+        },
+        {
+            "id": "I11",
+            "line_ids": [
+                "L9",
+                "L14"
+            ],
+            "x": 71.25,
+            "y": 85.70069885253906
+        },
+        {
+            "id": "I12",
+            "line_ids": [
+                "L12",
+                "L18",
+                "L23"
+            ],
+            "x": 183.54112243652344,
+            "y": 83.1130142211914
+        }
+    ],
+    "candidate_line_count": 23,
+    "candidate_lines": [
+        {
+            "angle_degrees": 0,
+            "id": "L1",
+            "length_px": 171.5,
+            "x1": 68.5,
+            "x2": 240,
+            "y1": 71,
+            "y2": 71
+        },
+        {
+            "angle_degrees": -0.12787757640532904,
+            "id": "L2",
+            "length_px": 170.49105573765758,
+            "x1": 70.50859832763672,
+            "x2": 240.99923706054688,
+            "y1": 105.18074798583984,
+            "y2": 104.80023193359375
+        },
+        {
+            "angle_degrees": 0,
+            "id": "L3",
+            "length_px": 57.5,
+            "x1": 182.5,
+            "x2": 240,
+            "y1": 51.25,
+            "y2": 51.25
+        },
+        {
+            "angle_degrees": 5.856013375958995,
+            "id": "L4",
+            "length_px": 19.60229578391266,
+            "x1": 138.5,
+            "x2": 158,
+            "y1": 94,
+            "y2": 96
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L5",
+            "length_px": 44,
+            "x1": 127.5,
+            "x2": 127.5,
+            "y1": 108.5,
+            "y2": 64.5
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L6",
+            "length_px": 20,
+            "x1": 129,
+            "x2": 129,
+            "y1": 50.5,
+            "y2": 30.5
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L7",
+            "length_px": 15,
+            "x1": 240,
+            "x2": 240,
+            "y1": 71.5,
+            "y2": 56.5
+        },
+        {
+            "angle_degrees": 0,
+            "id": "L8",
+            "length_px": 26.5,
+            "x1": 170,
+            "x2": 196.5,
+            "y1": 88.5,
+            "y2": 88.5
+        },
+        {
+            "angle_degrees": -1.506399822271899,
+            "id": "L9",
+            "length_px": 25.491189799764797,
+            "x1": 57.04140090942383,
+            "x2": 82.5237808227539,
+            "y1": 86.07434844970703,
+            "y2": 85.40422058105469
+        },
+        {
+            "angle_degrees": 8.044609611045711,
+            "id": "L10",
+            "length_px": 15.322512600059653,
+            "x1": 80.19384002685547,
+            "x2": 95.36557006835938,
+            "y1": 41.7105598449707,
+            "y2": 43.854854583740234
+        },
+        {
+            "angle_degrees": 3.814074962730793,
+            "id": "L11",
+            "length_px": 15.033296378372908,
+            "x1": 102,
+            "x2": 117,
+            "y1": 46.5,
+            "y2": 47.5
+        },
+        {
+            "angle_degrees": 88.72513403551694,
+            "id": "L12",
+            "length_px": 26.549052258430088,
+            "x1": 183.49359130859375,
+            "x2": 184.0842742919922,
+            "y1": 80.97789001464844,
+            "y2": 107.52037048339844
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L13",
+            "length_px": 24,
+            "x1": 240.25,
+            "x2": 240.25,
+            "y1": 108.5,
+            "y2": 84.5
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L14",
+            "length_px": 23.5,
+            "x1": 71.25,
+            "x2": 71.25,
+            "y1": 108.5,
+            "y2": 85
+        },
+        {
+            "angle_degrees": -2.1210964637272425,
+            "id": "L15",
+            "length_px": 13.509256086106296,
+            "x1": 80,
+            "x2": 93.5,
+            "y1": 46,
+            "y2": 45.5
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L16",
+            "length_px": 22.5,
+            "x1": 126,
+            "x2": 126,
+            "y1": 50.5,
+            "y2": 28
+        },
+        {
+            "angle_degrees": -88.56790308082326,
+            "id": "L17",
+            "length_px": 20.006249023742555,
+            "x1": 183.5,
+            "x2": 184,
+            "y1": 72.5,
+            "y2": 52.5
+        },
+        {
+            "angle_degrees": -9.854313481643842,
+            "id": "L18",
+            "length_px": 21.95293485723764,
+            "x1": 169.93359375,
+            "x2": 191.56263732910156,
+            "y1": 86.61772155761719,
+            "y2": 82.8606185913086
+        },
+        {
+            "angle_degrees": 7.352379330175029,
+            "id": "L19",
+            "length_px": 15.628499608087784,
+            "x1": 180.5,
+            "x2": 196,
+            "y1": 89,
+            "y2": 91
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L20",
+            "length_px": 18,
+            "x1": 191.5,
+            "x2": 191.5,
+            "y1": 69.5,
+            "y2": 51.5
+        },
+        {
+            "angle_degrees": 0,
+            "id": "L21",
+            "length_px": 13,
+            "x1": 144,
+            "x2": 157,
+            "y1": 97.5,
+            "y2": 97.5
+        },
+        {
+            "angle_degrees": -90.00000250447816,
+            "id": "L22",
+            "length_px": 18.5,
+            "x1": 211.25,
+            "x2": 211.25,
+            "y1": 69.5,
+            "y2": 51
+        },
+        {
+            "angle_degrees": 1.1457628458874638,
+            "id": "L23",
+            "length_px": 25.004999500099974,
+            "x1": 166.5,
+            "x2": 191.5,
+            "y1": 80.5,
+            "y2": 81
+        }
+    ],
+    "format": "rodstudio-image-detection",
+    "image_height": 127,
+    "image_width": 303,
+    "model_draft": {
+        "beam_found": true,
+        "coordinate_system": "source_image_pixels; x increases right, y increases down",
+        "loads": [
+            {
+                "application_node_id": null,
+                "application_x_px": 211.5,
+                "application_y_px": 71,
+                "association_mode": "member_interval_overlap",
+                "confidence": 0.7586842105263158,
+                "direction": "down",
+                "end_x_px": 239.5,
+                "end_y_px": 51.5,
+                "id": "LD1",
+                "kind": "distributed_load_candidate",
+                "kind_label": "均布载荷候选",
+                "member_ids": [
+                    "MB3"
+                ],
+                "moment_sense": "unknown",
+                "needs_human_review": true,
+                "normalized_expression": "q",
+                "source_load_id": "L1",
+                "start_x_px": 183.5,
+                "start_y_px": 51.5,
+                "symbol_text": "q",
+                "text_candidate_ids": [
+                    "T7"
+                ]
+            },
+            {
+                "application_node_id": "N2",
+                "application_x_px": 127.5,
+                "application_y_px": 71,
+                "association_mode": "application_node",
+                "confidence": 0.64,
+                "direction": "down",
+                "end_x_px": 127.5,
+                "end_y_px": 71,
+                "id": "LD2",
+                "kind": "point_force_candidate",
+                "kind_label": "集中力候选",
+                "member_ids": [
+                    "MB1",
+                    "MB2"
+                ],
+                "moment_sense": "unknown",
+                "needs_human_review": true,
+                "normalized_expression": "q*a",
+                "source_load_id": "L2",
+                "start_x_px": 127.5,
+                "start_y_px": 28,
+                "symbol_text": "qa",
+                "text_candidate_ids": [
+                    "T4",
+                    "T8"
+                ]
+            },
+            {
+                "application_node_id": "N2",
+                "application_x_px": 127,
+                "application_y_px": 71,
+                "association_mode": "application_node",
+                "confidence": 0.68,
+                "direction": "unknown",
+                "end_x_px": 127,
+                "end_y_px": 97,
+                "id": "LD3",
+                "kind": "couple_candidate",
+                "kind_label": "力偶候选",
+                "member_ids": [
+                    "MB1",
+                    "MB2"
+                ],
+                "moment_sense": "counterclockwise_candidate",
+                "needs_human_review": true,
+                "normalized_expression": "q*a",
+                "source_load_id": "L3",
+                "start_x_px": 127,
+                "start_y_px": 46,
+                "symbol_text": "qa",
+                "text_candidate_ids": [
+                    "T2"
+                ]
+            }
+        ],
+        "main_beam_candidate": {
+            "x1_px": 70,
+            "x2_px": 242,
+            "y1_px": 71,
+            "y2_px": 71
+        },
+        "members": [
+            {
+                "dimension_confidence": 95.60076141357422,
+                "dimension_source": "ocr",
+                "dimension_text": "a",
+                "dimension_text_id": "T3",
+                "end_node_id": "N2",
+                "id": "MB1",
+                "length_px": 56.5,
+                "needs_human_review": true,
+                "physical_length": null,
+                "source_member_id": "M1",
+                "source_segment_index": 1,
+                "start_node_id": "N1",
+                "symbolic_length": "a"
+            },
+            {
+                "dimension_confidence": 0.45,
+                "dimension_source": "equal_pixel_length_inference_candidate",
+                "dimension_text": "a",
+                "dimension_text_id": null,
+                "end_node_id": "N3",
+                "id": "MB2",
+                "length_px": 51.5,
+                "needs_human_review": true,
+                "physical_length": null,
+                "source_member_id": "M1",
+                "source_segment_index": 2,
+                "start_node_id": "N2",
+                "symbolic_length": "a"
+            },
+            {
+                "dimension_confidence": 94.09911346435547,
+                "dimension_source": "ocr",
+                "dimension_text": "a",
+                "dimension_text_id": "T6",
+                "end_node_id": "N4",
+                "id": "MB3",
+                "length_px": 63,
+                "needs_human_review": true,
+                "physical_length": null,
+                "source_member_id": "M2",
+                "source_segment_index": 1,
+                "start_node_id": "N3",
+                "symbolic_length": "a"
+            }
+        ],
+        "nodes": [
+            {
+                "id": "N1",
+                "is_beam_endpoint": true,
+                "label": "A",
+                "needs_human_review": true,
+                "origin": "beam_endpoint",
+                "source_node_id": "N1",
+                "support_id": "SP1",
+                "x_px": 71,
+                "y_px": 71
+            },
+            {
+                "id": "N2",
+                "is_beam_endpoint": false,
+                "label": "",
+                "needs_human_review": true,
+                "origin": "load_application_candidate",
+                "source_node_id": null,
+                "support_id": null,
+                "x_px": 127.5,
+                "y_px": 71
+            },
+            {
+                "id": "N3",
+                "is_beam_endpoint": false,
+                "label": "D",
+                "needs_human_review": true,
+                "origin": "support_candidate",
+                "source_node_id": "N2",
+                "support_id": "SP2",
+                "x_px": 179,
+                "y_px": 71
+            },
+            {
+                "id": "N4",
+                "is_beam_endpoint": true,
+                "label": "B",
+                "needs_human_review": true,
+                "origin": "beam_endpoint",
+                "source_node_id": "N3",
+                "support_id": null,
+                "x_px": 242,
+                "y_px": 71
+            }
+        ],
+        "physical_units_known": false,
+        "status": "candidate_model_requires_human_review",
+        "supports": [
+            {
+                "confidence": 0.78,
+                "id": "SP1",
+                "needs_human_review": true,
+                "node_id": "N1",
+                "source_support_id": "S1",
+                "type": "pinned_support_candidate",
+                "type_label": "固定铰支座"
+            },
+            {
+                "confidence": 0.84,
+                "id": "SP2",
+                "needs_human_review": true,
+                "node_id": "N3",
+                "source_support_id": "S2",
+                "type": "roller_support_candidate",
+                "type_label": "滚动支座"
+            }
+        ],
+        "warnings": [
+            "部分杆件尺寸由相邻已识别尺寸和像素长度相似性推断；这不是 OCR 识别结果，必须人工确认。",
+            "已根据集中力/力偶作用位置补充内部节点并重新分割杆件；这些新增节点仍需人工核对。",
+            "所有节点、杆件、支座、荷载和文字关系均为自动识别候选，必须人工核对后才能用于力学计算。",
+            "当前坐标采用原图像素坐标（x 向右、y 向下）；符号尺寸仅保留 a、2a、3a 等表达式，尚未换算为实际长度单位。"
+        ]
+    },
+    "ocr_analysis": {
+        "engine": "Tesseract OCR (offline)",
+        "engine_available": true,
+        "initialized": true,
+        "message": "OCR 完成。识别结果为文字候选，仍需人工核对。",
+        "text_candidates": [
+            {
+                "associated_id": "N1",
+                "association_distance_px": 20.024984394500787,
+                "association_type": "nearest_node_candidate",
+                "category": "node_label_candidate",
+                "confidence": 96.97612762451172,
+                "display_text": "A",
+                "height": 8,
+                "id": "T1",
+                "needs_human_review": true,
+                "normalized_text": "A",
+                "raw_text": "A",
+                "width": 6,
+                "x": 48,
+                "y": 66
+            },
+            {
+                "associated_id": "L3",
+                "association_distance_px": 47.859168400631454,
+                "association_type": "nearest_load_candidate",
+                "category": "load_symbol_candidate",
+                "confidence": 95.4519271850586,
+                "display_text": "qa",
+                "height": 9,
+                "id": "T2",
+                "needs_human_review": true,
+                "normalized_text": "qa",
+                "raw_text": "qa",
+                "width": 13,
+                "x": 80,
+                "y": 41
+            },
+            {
+                "associated_id": "M1",
+                "association_distance_px": 26,
+                "association_type": "nearest_member_candidate",
+                "category": "dimension_candidate",
+                "confidence": 95.60076141357422,
+                "display_text": "a",
+                "height": 6,
+                "id": "T3",
+                "needs_human_review": true,
+                "normalized_text": "a",
+                "raw_text": "a",
+                "width": 7,
+                "x": 96,
+                "y": 94
+            },
+            {
+                "associated_id": "L2",
+                "association_distance_px": 46.52418725781247,
+                "association_type": "nearest_load_candidate",
+                "category": "load_symbol_candidate",
+                "confidence": 93.98294067382812,
+                "display_text": "qa",
+                "height": 9,
+                "id": "T4",
+                "needs_human_review": true,
+                "normalized_text": "qa",
+                "raw_text": "qa",
+                "width": 14,
+                "x": 137,
+                "y": 23
+            },
+            {
+                "associated_id": "N2",
+                "association_distance_px": 10.700467279516348,
+                "association_type": "nearest_node_candidate",
+                "category": "node_label_candidate",
+                "confidence": 64.64241790771484,
+                "display_text": "D",
+                "height": 11,
+                "id": "T5",
+                "needs_human_review": true,
+                "normalized_text": "D",
+                "raw_text": "D",
+                "width": 11,
+                "x": 165,
+                "y": 72
+            },
+            {
+                "associated_id": "M2",
+                "association_distance_px": 26,
+                "association_type": "nearest_member_candidate",
+                "category": "dimension_candidate",
+                "confidence": 94.09911346435547,
+                "display_text": "a",
+                "height": 6,
+                "id": "T6",
+                "needs_human_review": true,
+                "normalized_text": "a",
+                "raw_text": "a",
+                "width": 7,
+                "x": 209,
+                "y": 94
+            },
+            {
+                "associated_id": "L1",
+                "association_distance_px": 13.583077707206124,
+                "association_type": "nearest_load_candidate",
+                "category": "load_symbol_candidate",
+                "confidence": 92.09374237060547,
+                "display_text": "q",
+                "height": 8,
+                "id": "T7",
+                "needs_human_review": true,
+                "normalized_text": "q",
+                "raw_text": "q",
+                "width": 6,
+                "x": 210,
+                "y": 34
+            },
+            {
+                "associated_id": "L2",
+                "association_distance_px": 94.53041838477179,
+                "association_type": "nearest_load_candidate",
+                "category": "load_symbol_candidate",
+                "confidence": 41.19401550292969,
+                "display_text": "f",
+                "height": 18,
+                "id": "T8",
+                "needs_human_review": true,
+                "normalized_text": "f",
+                "raw_text": "f",
+                "width": 3,
+                "x": 220,
+                "y": 52
+            },
+            {
+                "associated_id": "N3",
+                "association_distance_px": 13.0862523283024,
+                "association_type": "nearest_node_candidate",
+                "category": "node_label_candidate",
+                "confidence": 91.68095397949219,
+                "display_text": "B",
+                "height": 13,
+                "id": "T9",
+                "needs_human_review": true,
+                "normalized_text": "B",
+                "raw_text": "B",
+                "width": 8,
+                "x": 251,
+                "y": 66
+            }
+        ],
+        "warning": "OCR 文字、类别和最近邻关联均为候选；不得将 OCR 输出直接视为已核实的工程参数。"
+    },
+    "raw_hough_segment_count": 41,
+    "source_image": "sample_03_point_and_uniform.jpg",
+    "structure_analysis": {
+        "algorithm": "horizontal beam morphology + support-pattern geometry + beam-axis topology; V0.6 adds repeated-arrow, vertical point-force, and opposed-horizontal-arrow couple candidates",
+        "beam_found": true,
+        "beam_score": 0.7855921103921415,
+        "fixed_end_candidate": false,
+        "horizontal_candidates": [
+            {
+                "fixed_end_cue": false,
+                "rank": 1,
+                "score": 0.7855921103921415,
+                "support_cluster_count": 2,
+                "support_coverage": 0.13872832369942195,
+                "x1": 70,
+                "x2": 242,
+                "y1": 71,
+                "y2": 71
+            },
+            {
+                "fixed_end_cue": false,
+                "rank": 2,
+                "score": 0.3849731036095736,
+                "support_cluster_count": 0,
+                "support_coverage": 0,
+                "x1": 72,
+                "x2": 243,
+                "y1": 103.5,
+                "y2": 103.5
+            }
+        ],
+        "load_candidates": [
+            {
+                "application_x": 211.5,
+                "application_y": 71,
+                "arrow_count": 7,
+                "arrow_positions": [
+                    {
+                        "x": 183.5,
+                        "y": 71
+                    },
+                    {
+                        "x": 192,
+                        "y": 71
+                    },
+                    {
+                        "x": 201.5,
+                        "y": 71
+                    },
+                    {
+                        "x": 211,
+                        "y": 71
+                    },
+                    {
+                        "x": 220.5,
+                        "y": 71
+                    },
+                    {
+                        "x": 229.5,
+                        "y": 71
+                    },
+                    {
+                        "x": 239.5,
+                        "y": 71
+                    }
+                ],
+                "confidence": 0.7586842105263158,
+                "direction": "down",
+                "id": "L1",
+                "kind": "distributed_load_candidate",
+                "kind_label": "均布载荷候选",
+                "member_ids": [
+                    "M2"
+                ],
+                "moment_sense": "unknown",
+                "needs_human_review": true,
+                "x1": 183.5,
+                "x2": 239.5,
+                "y1": 51.5,
+                "y2": 51.5
+            },
+            {
+                "application_x": 127.5,
+                "application_y": 71,
+                "arrow_count": 1,
+                "arrow_positions": [
+                ],
+                "confidence": 0.64,
+                "direction": "down",
+                "id": "L2",
+                "kind": "vertical_point_force_candidate",
+                "kind_label": "竖向集中力候选",
+                "member_ids": [
+                    "M1"
+                ],
+                "moment_sense": "unknown",
+                "needs_human_review": true,
+                "x1": 127.5,
+                "x2": 127.5,
+                "y1": 28,
+                "y2": 71
+            },
+            {
+                "application_x": 127,
+                "application_y": 71,
+                "arrow_count": 2,
+                "arrow_positions": [
+                    {
+                        "x": 103,
+                        "y": 46
+                    },
+                    {
+                        "x": 159,
+                        "y": 97
+                    }
+                ],
+                "confidence": 0.68,
+                "direction": "unknown",
+                "id": "L3",
+                "kind": "couple_candidate",
+                "kind_label": "力偶候选",
+                "member_ids": [
+                    "M1"
+                ],
+                "moment_sense": "counterclockwise_candidate",
+                "needs_human_review": true,
+                "x1": 127,
+                "x2": 127,
+                "y1": 46,
+                "y2": 97
+            }
+        ],
+        "load_detection_warning": "均布载荷、竖向集中力和力偶由局部线条几何推断；力偶转向只是候选；confidence 为规则评分而非统计概率；水平单独集中力、荷载文字数值及尺寸尚未可靠识别。",
+        "main_beam_candidate": {
+            "x1": 70,
+            "x2": 242,
+            "y1": 71,
+            "y2": 71
+        },
+        "member_candidates": [
+            {
+                "end_node": "N2",
+                "id": "M1",
+                "length_px": 108,
+                "start_node": "N1",
+                "type": "horizontal_member_candidate",
+                "x1": 71,
+                "x2": 179,
+                "y1": 71,
+                "y2": 71
+            },
+            {
+                "end_node": "N3",
+                "id": "M2",
+                "length_px": 63,
+                "start_node": "N2",
+                "type": "horizontal_member_candidate",
+                "x1": 179,
+                "x2": 242,
+                "y1": 71,
+                "y2": 71
+            }
+        ],
+        "node_candidates": [
+            {
+                "id": "N1",
+                "is_beam_endpoint": true,
+                "is_support_candidate": true,
+                "support_confidence": 0.78,
+                "support_type": "pinned_support_candidate",
+                "x": 71,
+                "y": 71
+            },
+            {
+                "id": "N2",
+                "is_beam_endpoint": false,
+                "is_support_candidate": true,
+                "support_confidence": 0.84,
+                "support_type": "roller_support_candidate",
+                "x": 179,
+                "y": 71
+            },
+            {
+                "id": "N3",
+                "is_beam_endpoint": true,
+                "is_support_candidate": false,
+                "support_type": "none",
+                "x": 242,
+                "y": 71
+            }
+        ],
+        "support_coverage": 0.13872832369942195,
+        "support_position_candidates": [
+            {
+                "confidence": 0.78,
+                "evidence": {
+                    "fixed_boundary_cue": false,
+                    "horizontal_line_cluster_count": 1,
+                    "triangular_pattern_cue": true
+                },
+                "id": "S1",
+                "type": "pinned_support_candidate",
+                "type_label": "固定铰支座",
+                "x": 72,
+                "y": 71
+            },
+            {
+                "confidence": 0.84,
+                "evidence": {
+                    "fixed_boundary_cue": false,
+                    "horizontal_line_cluster_count": 2,
+                    "triangular_pattern_cue": true
+                },
+                "id": "S2",
+                "type": "roller_support_candidate",
+                "type_label": "滚动支座",
+                "x": 179,
+                "y": 71
+            }
+        ],
+        "warning": "当前仅对一根近似水平主梁建立顺序连接；支座和荷载均为几何启发式候选；力偶根据竖向连接线及相反方向水平箭头推断，转向需人工核对；尚未可靠识别水平单独集中力、OCR 数值和尺寸。"
+    },
+    "version": "0.8.3",
+    "warning": "V0.8.3 模型草案增加力偶附近的公式局部 OCR、节点标签大小写规范和相邻等像素长度尺寸推断；仍不是已确认的力学模型，坐标为像素，尺寸和荷载表达式需要人工核对。"
+}

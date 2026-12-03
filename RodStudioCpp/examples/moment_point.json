@@ -1,0 +1,43 @@
+{
+  "schema": "rod-studio",
+  "version": 3,
+  "name": "弯矩示例：简支梁跨中集中力",
+  "units": "m",
+  "forceUnits": "kN",
+  "nextNode": 3,
+  "nextMember": 2,
+  "nextLoad": 2,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N2",
+      "x": 6,
+      "y": 0,
+      "hinge": false,
+      "support": "roller"
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    }
+  ],
+  "loads": [
+    {
+      "id": "P1",
+      "type": "point",
+      "memberId": "M1",
+      "t": 0.5,
+      "fx": 0,
+      "fy": -10
+    }
+  ]
+}

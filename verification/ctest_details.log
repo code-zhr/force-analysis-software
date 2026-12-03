@@ -1,0 +1,1001 @@
+Start testing: Dec 02 12:25 CST
+----------------------------------------------------------
+1/35 Testing: suite.review_adapter
+1/35 Test: suite.review_adapter
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/image_adapter_tests" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1"
+Directory: /workspace/scratch/52e458cbc514/build-suite
+"suite.review_adapter" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS unconfirmed candidates cannot become a solver model
+PASS partial uniform extents and symbolic scale survive a roundtrip
+PASS missing lengths loads directions and unknown supports stay unknown
+PASS units cannot silently mix numeric and symbolic geometry
+PASS numeric geometry and excluded candidate handling
+PASS point sign and couple side are preserved
+PASS invalid topology and partial evidence are refused
+PASS four historical drafts can be reviewed without changing sources
+8 adapter scenarios passed
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"suite.review_adapter" end time: Dec 02 12:25 CST
+"suite.review_adapter" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/35 Testing: suite.v03_text_import
+2/35 Test: suite.v03_text_import
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/v03_import_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite
+"suite.v03_text_import" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+V0.3 status, bounding boxes and image dimensions checked
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"suite.v03_text_import" end time: Dec 02 12:25 CST
+"suite.v03_text_import" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/35 Testing: suite.desktop_image_flow
+3/35 Test: suite.desktop_image_flow
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/image_gui_tests" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1" "/workspace/scratch/52e458cbc514/build-suite/bin/recognition_cli"
+Directory: /workspace/scratch/52e458cbc514/build-suite
+"suite.desktop_image_flow" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+This plugin does not support propagateSizeHints()
+Real image -> subprocess -> editable review -> save/reload -> shear equilibrium passed; confirmation invalidation and backend-failure checks passed.
+<end of output>
+Test time =   0.64 sec
+----------------------------------------------------------
+Test Passed.
+"suite.desktop_image_flow" end time: Dec 02 12:25 CST
+"suite.desktop_image_flow" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/35 Testing: unit.model_builder_legacy
+4/35 Test: unit.model_builder_legacy
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/model_builder_v083_test"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"unit.model_builder_legacy" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: missing middle a inferred only as a geometry candidate
+PASS: lowercase OCR node label c normalized to C
+PASS: 2a:a split preserved and internal C label normalized
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"unit.model_builder_legacy" end time: Dec 02 12:25 CST
+"unit.model_builder_legacy" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/35 Testing: unit.model_contract
+5/35 Test: unit.model_contract
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/model_contract_test"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"unit.model_contract" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: canonical expressions and unsupported input
+PASS: unknown OCR parameters stay unknown
+PASS: colocated loads and length conservation
+PASS: positive overlap and reversed interval
+PASS: matching-neighbor inference and provenance
+PASS: unequal pixel segments
+PASS: unlinked support
+PASS: formula specificity
+PASS: empty data and invalid source indices
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"unit.model_contract" end time: Dec 02 12:25 CST
+"unit.model_contract" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/35 Testing: unit.checks_active_in_release
+6/35 Test: unit.checks_active_in_release
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/model_contract_test" "--intentional-failure"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"unit.checks_active_in_release" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/model_contract_test.cpp:207: false
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"unit.checks_active_in_release" end time: Dec 02 12:25 CST
+"unit.checks_active_in_release" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/35 Testing: unit.vision_contract
+7/35 Test: unit.vision_contract
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/vision_contract_test"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"unit.vision_contract" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+Synthetic beam endpoints: [26, 60] -> [218, 60]
+Synthetic beam endpoints: [26, 60] -> [218, 60]
+Synthetic beam endpoints: [26, 60] -> [218, 60]
+PASS: empty vision inputs and independent gray/BGR/BGRA beam, no invented supports/loads
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"unit.vision_contract" end time: Dec 02 12:25 CST
+"unit.vision_contract" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/35 Testing: unit.quality_gate_contract
+8/35 Test: unit.quality_gate_contract
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/pipeline_regression_test" "--self-test-quality-gate"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"unit.quality_gate_contract" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+KNOWN DEFECT EXAMPLE at /field
+NEW QUALITY MISMATCH at /field
+NEW QUALITY MISMATCH at /field
+NEW QUALITY MISMATCH at /another_field
+PASS: known-issue exceptions require the exact case, field and observed value
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"unit.quality_gate_contract" end time: Dec 02 12:25 CST
+"unit.quality_gate_contract" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/35 Testing: integration.infrastructure
+9/35 Test: integration.infrastructure
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/infrastructure_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"integration.infrastructure" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+Error opening data file /tmp/infrastructure_test-anHKap/eng.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'eng'
+Tesseract couldn't load any languages!
+PASS: immutable sample and historical output hashes
+PASS: empty input, blank image, invalid OCR data, partial exports, Unicode JSON and write failure
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Passed.
+"integration.infrastructure" end time: Dec 02 12:25 CST
+"integration.infrastructure" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/35 Testing: integration.cli
+10/35 Test: integration.cli
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/cli_contract_test" "/workspace/scratch/52e458cbc514/build-suite/bin/recognition_cli" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/samples/sample_01_simply_supported.jpg"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"integration.cli" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: CLI Unicode paths, JSON/PNG, OCR requirement and error exit codes
+<end of output>
+Test time =   1.67 sec
+----------------------------------------------------------
+Test Passed.
+"integration.cli" end time: Dec 02 12:25 CST
+"integration.cli" time elapsed: 00:00:01
+----------------------------------------------------------
+
+11/35 Testing: integration.gui_startup
+11/35 Test: integration.gui_startup
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/gui_smoke_test"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"integration.gui_startup" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: Qt window starts with expected initial controls
+<end of output>
+Test time =   0.13 sec
+----------------------------------------------------------
+Test Passed.
+"integration.gui_startup" end time: Dec 02 12:25 CST
+"integration.gui_startup" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/35 Testing: regression.history.sample_01_simply_supported
+12/35 Test: regression.history.sample_01_simply_supported
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_01_simply_supported_model_draft.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.history.sample_01_simply_supported" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.history.sample_01_simply_supported" end time: Dec 02 12:25 CST
+"regression.history.sample_01_simply_supported" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/35 Testing: regression.local_reference.sample_01_simply_supported
+13/35 Test: regression.local_reference.sample_01_simply_supported
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/reference/v083-linux/sample_01_simply_supported.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.local_reference.sample_01_simply_supported" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.local_reference.sample_01_simply_supported" end time: Dec 02 12:25 CST
+"regression.local_reference.sample_01_simply_supported" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/35 Testing: integration.ocr.sample_01_simply_supported
+14/35 Test: integration.ocr.sample_01_simply_supported
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/pipeline_regression_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/samples/sample_01_simply_supported.jpg" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/annotations/sample_01_simply_supported.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/known_issues.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_01_simply_supported_model_draft.json" "/workspace/scratch/52e458cbc514/build-suite/ImageRecognition/test-results/sample_01_simply_supported"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"integration.ocr.sample_01_simply_supported" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 545
+Estimating resolution as 832
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 5 blob text block, but using orientation anyway: 0
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=0
+<end of output>
+Test time =   0.40 sec
+----------------------------------------------------------
+Test Passed.
+"integration.ocr.sample_01_simply_supported" end time: Dec 02 12:25 CST
+"integration.ocr.sample_01_simply_supported" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/35 Testing: regression.history.sample_02_overhanging_beam
+15/35 Test: regression.history.sample_02_overhanging_beam
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_02_overhanging_beam_model_draft.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.history.sample_02_overhanging_beam" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.history.sample_02_overhanging_beam" end time: Dec 02 12:25 CST
+"regression.history.sample_02_overhanging_beam" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/35 Testing: regression.local_reference.sample_02_overhanging_beam
+16/35 Test: regression.local_reference.sample_02_overhanging_beam
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/reference/v083-linux/sample_02_overhanging_beam.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.local_reference.sample_02_overhanging_beam" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.local_reference.sample_02_overhanging_beam" end time: Dec 02 12:25 CST
+"regression.local_reference.sample_02_overhanging_beam" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/35 Testing: integration.ocr.sample_02_overhanging_beam
+17/35 Test: integration.ocr.sample_02_overhanging_beam
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/pipeline_regression_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/samples/sample_02_overhanging_beam.jpg" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/annotations/sample_02_overhanging_beam.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/known_issues.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_02_overhanging_beam_model_draft.json" "/workspace/scratch/52e458cbc514/build-suite/ImageRecognition/test-results/sample_02_overhanging_beam"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"integration.ocr.sample_02_overhanging_beam" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 681
+Estimating resolution as 1047
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 13 blob text block, but using orientation anyway: 0
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=0
+<end of output>
+Test time =   0.50 sec
+----------------------------------------------------------
+Test Passed.
+"integration.ocr.sample_02_overhanging_beam" end time: Dec 02 12:25 CST
+"integration.ocr.sample_02_overhanging_beam" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/35 Testing: regression.history.sample_03_point_and_uniform
+18/35 Test: regression.history.sample_03_point_and_uniform
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_03_point_and_uniform_model_draft.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.history.sample_03_point_and_uniform" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.history.sample_03_point_and_uniform" end time: Dec 02 12:25 CST
+"regression.history.sample_03_point_and_uniform" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/35 Testing: regression.local_reference.sample_03_point_and_uniform
+19/35 Test: regression.local_reference.sample_03_point_and_uniform
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/reference/v083-linux/sample_03_point_and_uniform.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.local_reference.sample_03_point_and_uniform" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.local_reference.sample_03_point_and_uniform" end time: Dec 02 12:25 CST
+"regression.local_reference.sample_03_point_and_uniform" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/35 Testing: integration.ocr.sample_03_point_and_uniform
+20/35 Test: integration.ocr.sample_03_point_and_uniform
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/pipeline_regression_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/samples/sample_03_point_and_uniform.jpg" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/annotations/sample_03_point_and_uniform.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/known_issues.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_03_point_and_uniform_model_draft.json" "/workspace/scratch/52e458cbc514/build-suite/ImageRecognition/test-results/sample_03_point_and_uniform"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"integration.ocr.sample_03_point_and_uniform" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 431
+Estimating resolution as 614
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 7 blob text block, but using orientation anyway: 0
+KNOWN DEFECT OCR-004 at /loads/2/magnitude_expression
+KNOWN DEFECT OCR-002 at /nodes/1/label
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=2
+<end of output>
+Test time =   0.39 sec
+----------------------------------------------------------
+Test Passed.
+"integration.ocr.sample_03_point_and_uniform" end time: Dec 02 12:25 CST
+"integration.ocr.sample_03_point_and_uniform" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/35 Testing: regression.history.sample_04_cantilever
+21/35 Test: regression.history.sample_04_cantilever
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_04_cantilever_model_draft.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.history.sample_04_cantilever" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.history.sample_04_cantilever" end time: Dec 02 12:25 CST
+"regression.history.sample_04_cantilever" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/35 Testing: regression.local_reference.sample_04_cantilever
+22/35 Test: regression.local_reference.sample_04_cantilever
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/fixture_replay_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/reference/v083-linux/sample_04_cantilever.json"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"regression.local_reference.sample_04_cantilever" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS: frozen candidates rebuild the complete historical model_draft
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"regression.local_reference.sample_04_cantilever" end time: Dec 02 12:25 CST
+"regression.local_reference.sample_04_cantilever" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/35 Testing: integration.ocr.sample_04_cantilever
+23/35 Test: integration.ocr.sample_04_cantilever
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/pipeline_regression_test" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/samples/sample_04_cantilever.jpg" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/annotations/sample_04_cantilever.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/tests/known_issues.json" "/workspace/scratch/52e458cbc514/RodStudio_LocalSuite_v0.1/ImageRecognition/baseline/v0.8.3/sample_04_cantilever_model_draft.json" "/workspace/scratch/52e458cbc514/build-suite/ImageRecognition/test-results/sample_04_cantilever"
+Directory: /workspace/scratch/52e458cbc514/build-suite/ImageRecognition
+"integration.ocr.sample_04_cantilever" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 412
+Estimating resolution as 480
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 8 blob text block, but using orientation anyway: 0
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=0
+<end of output>
+Test time =   0.42 sec
+----------------------------------------------------------
+Test Passed.
+"integration.ocr.sample_04_cantilever" end time: Dec 02 12:25 CST
+"integration.ocr.sample_04_cantilever" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/35 Testing: model_tests
+24/35 Test: model_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/model_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"model_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS symbolic member length adopts one scale and roundtrips version five
+PASS invalid geometry expressions do not partly modify the model
+PASS geometry schema cannot be silently interpreted as numeric coordinates
+PASS horizontal vertical inclined members
+PASS crossing is not a connection
+PASS endpoint on member splits and connects
+PASS hinge split preserves length and supports
+PASS pin and hinge are independent
+PASS hinge rejects fixed support but accepts an extra branch
+PASS duplicate zero and overlapping bars rejected
+PASS move updates lengths and rejects coincident nodes
+PASS arbitrary point force retains non grid location
+PASS inclined uniform uses actual length
+PASS mixed force loads conserve resultant through split
+PASS point at hinge becomes single node force
+PASS signed couples have no resultant force
+PASS couple at hinge retains chosen member end
+PASS shared hinge couple rejected explicit end accepted
+PASS nodal couple prevents ambiguous hinge conversion
+PASS mixed couples force and patches conserve moment
+PASS delete load leaves geometry and other loads
+PASS delete member removes loads and orphan nodes
+PASS delete branch retains surviving node couple
+PASS zero force zero couple invalid range rejected
+PASS web JSON versions 1 2 3 roundtrip
+PASS all examples survive JSON export exactly
+PASS invalid JSON object and node attributes rejected
+PASS wrong version units and duplicate IDs rejected
+PASS snapshots restore a deleted couple with its side
+PASS member endpoint edits are atomic and permit endpoint swaps
+PASS translation preserves off grid length and load fractions
+PASS translation updates connected members supports and node loads
+PASS translation into previous endpoint position is valid
+PASS invalid translation rolls back collision overlap bounds
+PASS four fixed wall directions survive JSON roundtrip
+PASS legacy fixed wall defaults down and invalid direction rejected
+36 tests, 0 failures
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"model_tests" end time: Dec 02 12:25 CST
+"model_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/35 Testing: shear_tests
+25/35 Test: shear_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/shear_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"shear_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS packaged shear examples match elementary reference values
+PASS central point force has exact one sided jump
+PASS eccentric point force
+PASS full uniform load is linear with exact zero crossing
+PASS partial uniform load has constant outer intervals
+PASS overlapping uniform loads superpose
+PASS coincident forces produce one combined jump
+PASS opposite loads cancel without making the structure unstable
+PASS node load at support is carried by the reaction
+PASS member load at support is included on the correct side
+PASS horizontal cantilever tip node force
+PASS horizontal cantilever member endpoint force
+PASS vertical cantilever with horizontal tip force
+PASS vertical uniform transverse loading
+PASS downward vertical member and reversed query follow local sign
+PASS reversed horizontal query mirrors station limits
+PASS rigid intermediate node and nodal point force
+PASS oppositely stored collinear members share one diagram
+PASS subsegment query uses the full structure reactions
+PASS reversed subsegment query
+PASS couple changes reactions but does not jump shear
+PASS pure cantilever couple has zero shear
+PASS free end nodal couple has zero shear
+PASS axial forces do not become shear
+PASS three hinged portal transmits horizontal and vertical reactions
+PASS three hinged portal under roof uniform loads
+PASS rigid L frame transfers loads around the corner
+PASS branch force creates a shear jump in a queried straight path
+PASS internal hinge releases moments in a determinate propped system
+PASS hinge side couple remains an applied member couple
+PASS disconnected unsupported or inclined structures are outside the query
+PASS inclined query and connected members participate in equilibrium
+PASS shallow members retain their actual tangent
+PASS mechanisms and missing supports are not reported as zero shear
+PASS existing Y roller does not restrain a vertical beam sideways
+PASS statically indeterminate fixed fixed beam is rejected
+PASS gaps noncollinear and identical endpoint queries are rejected
+PASS small and large beam lengths remain well scaled
+PASS non grid load and JSON roundtrip preserve result without mutating model
+39 shear tests, 0 failures
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"shear_tests" end time: Dec 02 12:25 CST
+"shear_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/35 Testing: structure_tests
+26/35 Test: structure_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/structure_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"structure_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS upright and inverted equilateral templates retain three exact equal sides
+PASS rectangle dimensions are independent and legacy square remains square
+PASS opposite triangles share two nodes and one edge to form a four-node parallelogram
+PASS shared boundary loads keep their IDs positions and intensity
+PASS a completely coincident template reuses the whole structure
+PASS joining preserves a fixed existing joint instead of turning it into a hinge
+PASS strict insertion and partial overlapping edges remain atomic failures
+PASS corner on an existing member requires an explicit node before connection
+PASS two-corner magnetic fit preserves the equilateral constraint
+PASS one-corner snap translates without changing template dimensions
+PASS out-of-range template and zero radius do not magnetize geometry
+PASS existing off-grid node coordinates remain authoritative during snapping
+PASS moving a whole triangle can join an existing triangle with four final nodes
+PASS duplicate reversed edge remaps point uniform and couple attachment coordinates
+PASS nodal loads follow their merged node once
+PASS support conflicts cancel the entire join without moving loads or nodes
+PASS disabling joining preserves the previous overlap rejection
+PASS a rectangle boundary moves only along its normal
+PASS resizing a rectangle updates adjacent rods and load locations
+PASS rectangle collapse inversion and crossing of a shared opposite edge are rejected
+PASS an ordinary member or skew quadrilateral has no rectangle constraint
+PASS joined symbolic geometry retains its parameter and serialization
+22 structure geometry tests, 0 failures
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"structure_tests" end time: Dec 02 12:25 CST
+"structure_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/35 Testing: inclined_tests
+27/35 Test: inclined_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/inclined_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"inclined_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS 3-4-5 cantilever resolves global vertical force into N Q and M
+PASS arbitrary angles in all quadrants agree with a tip-force closed form
+PASS pure inclined tension does not create shear or moment
+PASS pure inclined compression remains negative when queried backwards
+PASS normal tip force has no axial response
+PASS uniform intensity integrates over true slope length
+PASS partial overlapping uniform forces and a couple balance every cut
+PASS point force station retains one sided Q and N jumps at true distance
+PASS reversing an inclined mixed-load query mirrors Q N and reverses M
+PASS inclined subrange uses whole-structure actions and correct global positions
+PASS inclined simply supported beam retains global-Y roller
+PASS triangular pin-jointed structure has analytical tension and compression
+PASS pin-jointed triangle also accepts bending loads directly on slope members
+PASS inclined branch participates when a horizontal member is queried
+PASS two non-collinear inclined members form a stable three-hinged arch
+PASS three inclined branches can share an ideal hinge
+PASS inclined hinge chain exposes true cumulative distances and zero hinge moments
+PASS oppositely stored diagonal members give ordered whole-chain spans
+PASS symbolic length mixed forces and couple match several substitutions
+PASS symbolic formulas use physical slope distance rather than horizontal projection
+PASS symbolic irrational slope coefficients and opposite-sign loads remain usable
+PASS numeric coordinate mode substitutes length before inclined analysis
+PASS symbolic inclined hinge chain agrees with scaled equilibrium
+PASS rotation of a rigid cantilever preserves all local responses
+PASS very shallow and steep rods retain their actual tangent
+PASS inclined mechanisms and redundant supports still fail explicitly
+PASS gapped diagonal paths and shortcuts around corners are rejected
+PASS true small transverse loading survives cancellation cleanup beside large axial force
+PASS a wholly tiny inclined force is not removed by an absolute zero threshold
+PASS saved legacy diagonal models solve without a schema migration
+30 inclined tests, 0 failures
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"inclined_tests" end time: Dec 02 12:25 CST
+"inclined_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/35 Testing: moment_tests
+28/35 Test: moment_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/moment_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"moment_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS packaged moment examples match elementary reference values
+PASS central point force gives a continuous triangular moment diagram
+PASS eccentric point force maximum lies at its application point
+PASS uniform load produces the exact parabola and its interior maximum
+PASS partial uniform load has straight and curved intervals
+PASS overlapping uniform loads sum their moment curvatures
+PASS upward uniform load gives a negative parabola
+PASS positive applied couple makes a negative moment jump without a shear jump
+PASS eccentric couple has unequal limits and a jump extremum
+PASS multiple couples retain each signed jump
+PASS point force and couple combine without spurious moment jumps at the force
+PASS horizontal cantilever tip force has a negative root moment
+PASS reversed cantilever query reverses the moment sign
+PASS vertical cantilever follows the same local convention
+PASS downward vertical member and reversal
+PASS horizontal cantilever under uniform load
+PASS vertical cantilever under uniform horizontal load
+PASS axial force alone has no bending moment
+PASS interior cantilever couple produces a step in moment
+PASS free-end member couple leaves a nonzero end-section moment
+PASS free-end nodal couple leaves a constant moment
+PASS couple directly at the fixed support does not bend the span
+PASS force directly at fixed support leaves the span unloaded
+PASS unloaded structure has a zero moment diagram
+PASS ideal internal hinge has zero moment on both member sides
+PASS couple applied on the first hinge-side member is not erased
+PASS couple applied on the second hinge-side member keeps its own jump
+PASS three-hinged portal roof and column moments
+PASS uniformly loaded portal roof reaches zero at the crown hinge
+PASS rigid L frame transmits end moments around its corner
+PASS symmetric branched frame has continuous roof moment and a shear jump
+PASS collinear members stored in opposite directions retain moment continuity
+PASS subsegment retains its actual boundary moments
+PASS reversal swaps one-sided limits and negates moment
+PASS nonzero moment is preserved for a small couple on a long beam
+PASS internal zero moments are found on a curved segment
+PASS moment derivative agrees with the shear between events
+PASS nodal couple at a rigid intermediate connection makes its correct jump
+PASS large global coordinate offsets do not change the diagram
+PASS small and large member lengths give PL over four
+PASS moment calculation preserves model JSON
+PASS unsupported structures and invalid input remain explicit failures
+42 moment tests, 0 failures
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"moment_tests" end time: Dec 02 12:25 CST
+"moment_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/35 Testing: symbolic_tests
+29/35 Test: symbolic_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/symbolic_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"symbolic_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS four a length gives F a midspan moment and physical s formulas
+PASS uniform load on four a beam scales reactions with a and moments with a squared
+PASS free couple on symbolic beam scales shear inversely with a and preserves its moment jump
+PASS shared geometry and load parameter combine in mixed whole beam results
+PASS numeric point force still creates symbolic geometry results
+PASS symbolic vertical cantilever and fixed reaction moment scale consistently
+PASS symbolic common scale applies to hinged portal equilibrium
+PASS symbolic length requires positive parameter values for all numeric views
+PASS symbolic geometry survives save reopen split and member movement
+PASS F diagram retains F and the unassigned coefficient curve
+PASS uniform q diagram retains a quadratic coefficient interval
+PASS q a squared diagram keeps both sides of the moment jump
+PASS proportional F and P loads share one exact symbolic shape
+PASS opposite proportional loads combine with the signed factor
+PASS independent mixed load shapes remain separate instead of inventing parameter ratios
+PASS combined mixed diagram uses the complete force uniform load and couple response
+PASS combined extrema and sign changes are recomputed after superposition
+PASS combined reference changes preserve the original symbolic response and model
+PASS combined reversed and partial mixed queries agree with independent equilibrium solves
+PASS combined references validate missing parameters and cancelled denominator domains
+PASS equal shear with different moment jumps does not merge different shapes
+PASS zero symbolic bending and shear remain drawable
+PASS component superposition survives reversed vertical queries
+PASS parameters powers and decimal constants
+PASS fractions print in a readable exact simple form
+PASS unary minus has the conventional precedence relative to powers
+PASS parentheses and polynomial multiplication combine like terms
+PASS numeric expressions reduce without unknowns
+PASS negative integer powers and monomial denominators
+PASS cancelled denominators retain their nonzero-domain requirement
+PASS unicode multiplication minus and squared notation
+PASS implicit numerical multiplication and distinct parameter names
+PASS scientific notation and small nonzero coefficients survive
+PASS parameter names are case sensitive and missing values are rejected
+PASS formatted expressions can be parsed and evaluated again
+PASS malformed input unsupported operations and zero division are explicit errors
+PASS expression expansion and nesting have bounded complexity
+PASS central F load yields F over two reactions and triangular moment
+PASS q load yields symbolic linear shear and quadratic moment
+PASS q a squared couple preserves its symbolic moment jump
+PASS mixed symbols agree with independent numeric solves for varied assignments
+PASS numeric and symbolic loads superpose
+PASS same parameter across different loads is collected consistently
+PASS symbolic vertical cantilever and reverse query
+PASS reversed symbolic couple swaps and negates moment limits
+PASS subsegment query retains full structure reactions
+PASS partial and overlapping symbolic uniform loads
+PASS symbolic L frame transfers moment around the corner
+PASS symbolic three hinged portal reactions and hinge moments
+PASS inner hinge end couple remains an applied symbolic load
+PASS disconnected unknown loads are excluded from this query
+PASS zero assignments remove zero loads without invalidating the structure
+PASS division by unknowns is checked before numeric preview
+PASS symbolic loads save as version four and retain expressions exactly
+PASS legacy numeric saves remain version three
+PASS old schema cannot silently read symbolic strings
+PASS splitting members preserves symbolic load expressions and results
+PASS numeric solver cannot silently treat unknowns as zero
+PASS geometry remains numeric and reserved coordinate symbol is rejected in loads
+PASS invalid symbolic structures still report mechanisms and indeterminacy
+60 symbolic tests, 0 failures
+<end of output>
+Test time =   0.04 sec
+----------------------------------------------------------
+Test Passed.
+"symbolic_tests" end time: Dec 02 12:25 CST
+"symbolic_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/35 Testing: presentation_tests
+30/35 Test: presentation_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/presentation_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"presentation_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS floating point tails display clean integers and decimals
+PASS decimal places round both signs and remove trailing zeroes
+PASS tiny real quantities remain scientific rather than false zeroes
+PASS simple fractions can be switched to rounded symbolic coefficients
+PASS input expressions roundtrip at full precision while display is rounded
+PASS display formatting never changes saved geometry loads or computed forces
+PASS display preferences persist without affecting the model schema
+PASS central force splits four a into two a and two a
+PASS left and right follow geometry for reversed member endpoints
+PASS nearest inner hinge becomes the reference for an adjacent force
+PASS force on the inner hinge reports its left and right neighbours
+PASS uniform endpoints create one a two a one a dimensions
+PASS coincident loads and couples do not create zero dimension segments
+PASS support and rigid geometry nodes split the dimension chain
+PASS vertical rods use lower and upper reference points
+PASS disconnected collinear rods retain separate dimension chains
+PASS corner node loads show distances for each incident straight chain
+PASS distinct nearby load stations are retained
+PASS whole hinge chain keeps both loads and physical hinge equilibrium
+PASS symbolic whole chain preserves total distance boundary and combined response
+PASS hinge load creates the true shear jump in the whole chain
+PASS whole chain annotations do not erase an applied hinge end couple
+PASS reversed whole query reverses member ranges and boundary distances
+PASS third member extends chain with ordered cumulative spans
+PASS whole query does not combine a gap or turn into one straight rod
+PASS vertical hinge chain is ordered bottom to top
+26 presentation tests, 0 failures
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"presentation_tests" end time: Dec 02 12:25 CST
+"presentation_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/35 Testing: axial_tests
+31/35 Test: axial_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/axial_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"axial_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS horizontal tip tension is positive
+PASS horizontal tip compression is negative
+PASS member point load jumps axial force on its actual two sides
+PASS uniform axial load varies linearly
+PASS partial axial intensity has constant exterior segments
+PASS axial sign change is split at its zero
+PASS reversing a query preserves tension sign and swaps station sides
+PASS oppositely stored members preserve whole beam axial response
+PASS inner hinge transmits axial force without forcing it to zero
+PASS concentrated force at hinge produces the correct axial jump
+PASS vertical tension and reversed direction use tension positive
+PASS lateral load is not counted as axial force
+PASS rigid corner transfers compression into a vertical column
+PASS three hinged portal roof carries axial compression
+PASS free applied couple creates no fictitious axial load
+PASS symbolic lengths and axial loads agree with substituted equilibrium
+PASS symbolic formula uses physical cumulative distance
+PASS independent axial parameters with different shapes do not merge
+PASS mixed axial shear and moment loads retain independent responses
+PASS zero and small axial forces retain their actual magnitude
+PASS subrange starts with accumulated axial force from full structure
+PASS axial calculation and projection preserve saved model and transverse result
+22 axial tests, 0 failures
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"axial_tests" end time: Dec 02 12:25 CST
+"axial_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/35 Testing: editing_tests
+32/35 Test: editing_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/editing_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"editing_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS ordinary numeric models contain no forced geometry parameter
+PASS enable custom L while retaining physical numeric geometry
+PASS coordinate mode switches preserve symbolic geometry and load inputs
+PASS numeric coordinate inputs convert back to common geometry coefficients
+PASS numeric mode partially substitutes length but retains independent force symbols
+PASS numeric labels simplify loads using the displayed length reference
+PASS numeric reference can reverse a parameter dependent force arrow
+PASS geometry parameter rename updates related loads consistently
+PASS rename rejects collision with another independent force parameter
+PASS invalid mode settings never mutate the original model
+PASS mode reference and symbolic geometry roundtrip through JSON v6
+PASS legacy symbolic v5 still opens in symbolic coordinates
+PASS invalid persisted coordinate mode and reference are rejected
+PASS partial expression substitution retains other nonzero constraints
+PASS renaming expressions retains denominator constraints
+PASS moving a member point force preserves id magnitude and symbols
+PASS node force can move into a member without moving the node
+PASS nodal force stays nodal when placed at another endpoint
+PASS couple dragged onto a hinge retains an explicit member side
+PASS uniform translation preserves extent and intensity
+PASS uniform translation clamps the whole interval at an endpoint
+PASS uniform transfer to another rod preserves actual interval length
+PASS a too short destination rejects uniform load movement atomically
+PASS invalid load destinations leave the original model unchanged
+PASS symbolic load movement persists and recalculates the actual reaction
+PASS numeric mode preserves canceled independent load denominator constraints
+PASS length symbol rename preserves canceled denominator constraints
+27 editing tests, 0 failures
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"editing_tests" end time: Dec 02 12:25 CST
+"editing_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/35 Testing: freebody_tests
+33/35 Test: freebody_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/freebody_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"freebody_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS simply supported member carries both end actions and one applied load
+PASS cantilever tip node force is included once through its end joint action
+PASS nodal tip couple is not drawn as another applied member couple
+PASS uniform member loads integrate with the correct centroid moment
+PASS partial uniform and point loads balance on their actual intervals
+PASS axial end actions balance while the nodal end load is explanatory only
+PASS internal hinge transmits equal and opposite member end forces
+PASS external force at a shared hinge is not duplicated on both members
+PASS hinge end couple remains applied separately from zero joint moment
+PASS rigid corner transfers opposite couples into its adjoining members
+PASS vertical member uses global force directions and physical end moments
+PASS reversing member storage swaps endpoint names without reversing physical forces
+PASS symbolic end actions retain the common geometry parameter
+PASS symbolic applied couple scales end forces and moments correctly
+PASS symbolic all-member end actions match independently substituted numeric models
+PASS numeric coordinate view substitutes geometry before drawing the free body
+PASS free-body generation does not alter saved model settings or loads
+PASS an unsupported disconnected component does not block a stable one
+PASS indeterminate members use explicit unknown support actions
+PASS diagonal member produces solved and balanced global endpoint actions
+PASS mechanism keeps hinge moments released and end forces unknown
+PASS combined symbolic reference diagrams carry evaluated end action metadata
+PASS shared rigid pin node can transmit member couples without a support moment
+23 free-body tests, 0 failures
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"freebody_tests" end time: Dec 02 12:25 CST
+"freebody_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/35 Testing: joint_tests
+34/35 Test: joint_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/joint_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"joint_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS unloaded internal hinge has equal opposite member actions and no moment
+PASS joint member actions are opposite the matching isolated member ends
+PASS hinge node force is applied once and balances the two member actions
+PASS free end balances its original nodal force
+PASS fixed support includes both support force and support couple
+PASS nodal couple appears once in a rigid joint free body
+PASS support reactions agree with the independent structure reaction result
+PASS roller has only a global vertical support reaction
+PASS rigid members at a pin support retain cancelling member couples
+PASS member endpoint couple at a hinge is not repeated as a nodal couple
+PASS symbolic geometry and all joint forces retain exact parameter expressions
+PASS numeric coordinate reference is consistently applied to joint positions
+PASS joint diagrams do not mutate geometry coordinates loads or save metadata
+PASS disconnected unsupported components do not block solved joints
+PASS indeterminate joint support and member actions stay explicit unknowns
+PASS triangular template contains exactly three connected hinged members
+PASS square template has four equal sides and optional rigid corners
+PASS symbolic templates preserve the active common length parameter
+PASS templates append without changing the previous component or its loads
+PASS bad dimensions and overlapping templates leave the complete source unchanged
+PASS placing a template corner on an existing member is rejected atomically
+PASS hinged triangle solves while a square mechanism remains pending
+PASS deleting only a hinge preserves both members loads and support data
+PASS deleting only a support preserves the hinge and its two members
+24 joint/template tests, 0 failures
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"joint_tests" end time: Dec 02 12:25 CST
+"joint_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/35 Testing: group_tests
+35/35 Test: group_tests
+Command: "/workspace/scratch/52e458cbc514/build-suite/bin/group_tests"
+Directory: /workspace/scratch/52e458cbc514/build-suite/RodStudioCpp
+"group_tests" start time: Dec 02 12:25 CST
+Output:
+----------------------------------------------------------
+PASS three members share one hinge and can be hinged before or after branching
+PASS removing a branch preserves a hinge until fewer than two members remain
+PASS multi-member hinge rejects fixed support and an ambiguous nodal couple
+PASS three-member hinge numeric forces and all three releases satisfy equilibrium
+PASS couple can be applied to any explicitly chosen branch without hinge moment transfer
+PASS multi-hinge symbolic actions match independent numeric substitutions
+PASS version seven round-trips numeric symbolic and reference coordinate hinges
+PASS old schema versions do not silently accept a multi-member release
+PASS translating the complete structure preserves force results and all load offsets
+PASS shared nodes move once even when members nodes and hinges are all selected
+PASS moving selected member endpoints also updates unselected connected geometry
+PASS batch geometry validation rejects collisions without partial edits
+PASS multiple isolated loads translate along their unchanged member without changing strength
+PASS invalid load-only translation leaves all loads and counters untouched
+PASS copying a complete frame preserves topology hinges supports and unselected attached loads
+PASS a copied three-member hinge remains one shared three-member hinge
+PASS partial copies release no one-member hinge and keep the original hinge intact
+PASS a node or support cannot be copied as an invalid isolated node
+PASS copying just a load regenerates its ID and keeps the original
+PASS overlapping copies reject atomically without consuming IDs
+PASS clipboard copies can be pasted into another matching empty model
+PASS copy across differing coordinate conventions is rejected rather than rescaled silently
+PASS numeric reference copies preserve source coefficients and actual-meter distances
+PASS batch removal handles shared nodes components members and dependent loads once
+PASS batch hinge and support removal preserve all rods and loads
+PASS select-all deletion empties a structure with no orphaned loads
+PASS selection normalization rejects stale IDs and removes duplicate identities
+PASS clipboard snapshot excludes unrelated structures and loads
+PASS load-only clipboard snapshots retain only necessary positioning context
+PASS partial hinge snapshots preserve valid one-branch copy semantics
+PASS bounds include selected geometry and standalone load locations
+PASS label placement avoids geometry and earlier labels within the viewport
+PASS label placement is deterministic and clamps offscreen preferred locations
+PASS dense labels use spare canvas area without overlapping
+34 group/multi-hinge/layout tests, 0 failures
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"group_tests" end time: Dec 02 12:25 CST
+"group_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 02 12:25 CST

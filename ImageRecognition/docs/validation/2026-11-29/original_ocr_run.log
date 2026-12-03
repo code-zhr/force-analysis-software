@@ -1,0 +1,24 @@
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 545
+Estimating resolution as 832
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 5 blob text block, but using orientation anyway: 0
+sample_01_simply_supported.jpg OCR=1 nodes=3 members=2
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 681
+Estimating resolution as 1047
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 13 blob text block, but using orientation anyway: 0
+sample_02_overhanging_beam.jpg OCR=1 nodes=4 members=3
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 431
+Estimating resolution as 614
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 7 blob text block, but using orientation anyway: 0
+sample_03_point_and_uniform.jpg OCR=1 nodes=4 members=3
+Please call SetImage before SetSourceResolution.
+Estimating resolution as 412
+Estimating resolution as 480
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 8 blob text block, but using orientation anyway: 0
+sample_04_cantilever.jpg OCR=1 nodes=3 members=2

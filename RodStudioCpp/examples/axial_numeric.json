@@ -1,0 +1,72 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+        {
+            "end": 1,
+            "id": "Q1",
+            "memberId": "M1",
+            "qx": 2,
+            "qy": 0,
+            "start": 0,
+            "type": "uniform"
+        },
+        {
+            "fx": 6,
+            "fy": 0,
+            "id": "P2",
+            "memberId": "M2",
+            "t": 0.5,
+            "type": "point"
+        },
+        {
+            "fx": -2,
+            "fy": 0,
+            "id": "P3",
+            "nodeId": "N3",
+            "type": "point"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        },
+        {
+            "a": "N2",
+            "b": "N3",
+            "id": "M2"
+        }
+    ],
+    "name": "轴力示例：受拉与受压",
+    "nextLoad": 4,
+    "nextMember": 3,
+    "nextNode": 4,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "fixed",
+            "supportDirection": "left",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": true,
+            "id": "N2",
+            "support": null,
+            "x": 2,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N3",
+            "support": "roller",
+            "x": 4,
+            "y": 0
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 3
+}

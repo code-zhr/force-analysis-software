@@ -1,0 +1,26 @@
+[
+  {
+    "sample": "sample_01_simply_supported",
+    "full_json_exact": true,
+    "preview_pixels_equal": true,
+    "json_sha256": "81593895abafc16174731f3c76b6744c955e354435c765c63cc4bbdc8e07a613"
+  },
+  {
+    "sample": "sample_02_overhanging_beam",
+    "full_json_exact": true,
+    "preview_pixels_equal": true,
+    "json_sha256": "a42f6c2fec8286d19b3c4624cffe92d4f77895ff8eb122efcbddc399cc4a5572"
+  },
+  {
+    "sample": "sample_03_point_and_uniform",
+    "full_json_exact": true,
+    "preview_pixels_equal": true,
+    "json_sha256": "8383e188fe0a9294f1e42962d7a2e1c525946e07fcece24c1fd67658024a7ab0"
+  },
+  {
+    "sample": "sample_04_cantilever",
+    "full_json_exact": true,
+    "preview_pixels_equal": true,
+    "json_sha256": "c2cf9b76a1366229a83a9a9b49fcc9eb008d190dcb9446e518637da0704e3bd1"
+  }
+]

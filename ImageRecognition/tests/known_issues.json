@@ -1,0 +1,41 @@
+{
+  "policy": "Only these exact case/field/observed-value mismatches are accepted as known defects. A correct value is an improvement; any new mismatch fails. Do not automatically expand this ledger.",
+  "issues": [
+    {
+      "id": "OCR-001",
+      "case_id": "sample_02_overhanging_beam",
+      "path": "/nodes/1/label",
+      "observed_values": [
+        ""
+      ],
+      "description": "Historical V0.8.3 omits label C; local Linux original recovers C."
+    },
+    {
+      "id": "OCR-002",
+      "case_id": "sample_03_point_and_uniform",
+      "path": "/nodes/1/label",
+      "observed_values": [
+        ""
+      ],
+      "description": "Label C is absent in historical and local original output."
+    },
+    {
+      "id": "OCR-003",
+      "case_id": "sample_04_cantilever",
+      "path": "/loads/1/magnitude_expression",
+      "observed_values": [
+        ""
+      ],
+      "description": "Historical V0.8.3 omits end moment magnitude; local original recovers qa^2."
+    },
+    {
+      "id": "OCR-004",
+      "case_id": "sample_03_point_and_uniform",
+      "path": "/loads/2/magnitude_expression",
+      "observed_values": [
+        "q*a"
+      ],
+      "description": "Unmodified original on Linux produces qa rather than qa^2; environment-sensitive exponent loss, not a refactor change."
+    }
+  ]
+}

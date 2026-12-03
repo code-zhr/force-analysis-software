@@ -1,0 +1,22 @@
+[
+  {
+    "path": "src/model.cpp",
+    "same_as_original": true,
+    "sha256": "616a7803718daa722fd04d01b6ca0e5e319f48f5de68e410476ae615b058b2ae"
+  },
+  {
+    "path": "src/model.h",
+    "same_as_original": true,
+    "sha256": "e26ceda1472c1299d6a9481d2de6398086b0e2afe6d8926b5d09bcc571feb3af"
+  },
+  {
+    "path": "src/vision.h",
+    "same_as_original": true,
+    "sha256": "56c01df28c7b82f54b1c7738e84cc6cc73aa647dacfc9624f07b51686c3ef7f4"
+  },
+  {
+    "path": "src/mainwindow.h",
+    "same_as_original": true,
+    "sha256": "94ec3f7a1efa4b28b7a809ba3249ce82887e9de5c41d8dd00f0672ed5c58f3d5"
+  }
+]

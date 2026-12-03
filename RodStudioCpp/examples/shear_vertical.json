@@ -1,0 +1,43 @@
+{
+  "schema": "rod-studio",
+  "version": 3,
+  "name": "剪力示例：竖直悬臂杆",
+  "units": "m",
+  "forceUnits": "kN",
+  "nextNode": 3,
+  "nextMember": 2,
+  "nextLoad": 2,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "fixed",
+      "supportDirection": "down"
+    },
+    {
+      "id": "N2",
+      "x": 0,
+      "y": 4,
+      "hinge": false,
+      "support": null
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    }
+  ],
+  "loads": [
+    {
+      "id": "P1",
+      "type": "point",
+      "nodeId": "N2",
+      "fx": 10,
+      "fy": 0
+    }
+  ]
+}

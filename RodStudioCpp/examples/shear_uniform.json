@@ -1,0 +1,44 @@
+{
+  "schema": "rod-studio",
+  "version": 3,
+  "name": "剪力示例：简支梁均布载荷",
+  "units": "m",
+  "forceUnits": "kN",
+  "nextNode": 3,
+  "nextMember": 2,
+  "nextLoad": 2,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N2",
+      "x": 6,
+      "y": 0,
+      "hinge": false,
+      "support": "roller"
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    }
+  ],
+  "loads": [
+    {
+      "id": "Q1",
+      "type": "uniform",
+      "memberId": "M1",
+      "start": 0,
+      "end": 1,
+      "qx": 0,
+      "qy": -2
+    }
+  ]
+}

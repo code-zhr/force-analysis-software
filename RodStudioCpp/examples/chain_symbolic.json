@@ -1,0 +1,66 @@
+{
+    "forceUnits": "kN",
+    "lengthParameter": "a",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": "-F",
+            "id": "P1",
+            "memberId": "M2",
+            "t": 0.5,
+            "type": "point"
+        },
+        {
+            "end": 1,
+            "id": "Q2",
+            "memberId": "M1",
+            "qx": 0,
+            "qy": "-q",
+            "start": 0,
+            "type": "uniform"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        },
+        {
+            "a": "N2",
+            "b": "N3",
+            "id": "M2"
+        }
+    ],
+    "name": "铰接组合梁：2*a + 2*a",
+    "nextLoad": 3,
+    "nextMember": 3,
+    "nextNode": 4,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "fixed",
+            "supportDirection": "left",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": true,
+            "id": "N2",
+            "support": null,
+            "x": 2,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N3",
+            "support": "roller",
+            "x": 4,
+            "y": 0
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 5
+}

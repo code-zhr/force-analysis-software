@@ -1,0 +1,12 @@
+RodStudio_LocalSuite_v0.1.1 static repair checks
+
+PASS: interaction_tests.cpp clears focus before capturing numeric glyphs.
+PASS: interaction_tests.cpp retains a minimum ink-area assertion.
+PASS: interaction_tests.cpp accepts a one-CSS-pixel-wide numeric glyph and reports ink/columns on failure.
+PASS: canvas.cpp uses a named local QVector<Selection> in the select mouse-release path.
+PASS: window.cpp no longer specifies the unsupported comma-separated font-family fallback list.
+PASS: interaction_tests.cpp uses QPointF drag-event constructors instead of deprecated QPoint overloads.
+PASS: VLM_Test, ImageRecognition and baseline sample files were not edited by this repair.
+
+NOT RUN: C++/Qt compilation and CTest. This execution environment has no Qt6Config.cmake / Qt6 development package; CMake stops at find_package(Qt6 6.4).
+REQUIRED: Run .\build_and_run.ps1 on Windows/MSYS2 UCRT64 with full tests enabled.

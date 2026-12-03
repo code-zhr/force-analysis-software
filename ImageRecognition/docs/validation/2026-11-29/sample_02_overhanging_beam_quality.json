@@ -1,0 +1,148 @@
+{
+    "actual": {
+        "loads": [
+            {
+                "application_node_id": null,
+                "direction": "down",
+                "kind": "distributed_load_candidate",
+                "magnitude_expression": "q",
+                "member_ids": [
+                    "MB1"
+                ],
+                "moment_sense": "unknown"
+            },
+            {
+                "application_node_id": "N4",
+                "direction": "down",
+                "kind": "point_force_candidate",
+                "magnitude_expression": "q*a",
+                "member_ids": [
+                    "MB3"
+                ],
+                "moment_sense": "unknown"
+            },
+            {
+                "application_node_id": "N3",
+                "direction": "unknown",
+                "kind": "couple_candidate",
+                "magnitude_expression": "q*a^2",
+                "member_ids": [
+                    "MB2",
+                    "MB3"
+                ],
+                "moment_sense": "clockwise_candidate"
+            }
+        ],
+        "members": [
+            {
+                "symbolic_length": "a"
+            },
+            {
+                "symbolic_length": "a"
+            },
+            {
+                "symbolic_length": "a"
+            }
+        ],
+        "nodes": [
+            {
+                "label": "A"
+            },
+            {
+                "label": "C"
+            },
+            {
+                "label": "D"
+            },
+            {
+                "label": "B"
+            }
+        ],
+        "supports": [
+            {
+                "node_id": "N2",
+                "type": "pinned_support_candidate"
+            },
+            {
+                "node_id": "N3",
+                "type": "roller_support_candidate"
+            }
+        ]
+    },
+    "annotation_status": "provisional_visual_review_requires_owner_confirmation",
+    "expected": {
+        "loads": [
+            {
+                "application_node_id": null,
+                "direction": "down",
+                "kind": "distributed_load_candidate",
+                "magnitude_expression": "q",
+                "member_ids": [
+                    "MB1"
+                ],
+                "moment_sense": "unknown"
+            },
+            {
+                "application_node_id": "N4",
+                "direction": "down",
+                "kind": "point_force_candidate",
+                "magnitude_expression": "q*a",
+                "member_ids": [
+                    "MB3"
+                ],
+                "moment_sense": "unknown"
+            },
+            {
+                "application_node_id": "N3",
+                "direction": "unknown",
+                "kind": "couple_candidate",
+                "magnitude_expression": "q*a^2",
+                "member_ids": [
+                    "MB2",
+                    "MB3"
+                ],
+                "moment_sense": "clockwise_candidate"
+            }
+        ],
+        "members": [
+            {
+                "symbolic_length": "a"
+            },
+            {
+                "symbolic_length": "a"
+            },
+            {
+                "symbolic_length": "a"
+            }
+        ],
+        "nodes": [
+            {
+                "label": "A"
+            },
+            {
+                "label": "C"
+            },
+            {
+                "label": "D"
+            },
+            {
+                "label": "B"
+            }
+        ],
+        "supports": [
+            {
+                "node_id": "N2",
+                "type": "pinned_support_candidate"
+            },
+            {
+                "node_id": "N3",
+                "type": "roller_support_candidate"
+            }
+        ]
+    },
+    "gate_passed": true,
+    "known_defects": [
+    ],
+    "unexpected_mismatches": [
+    ]
+}

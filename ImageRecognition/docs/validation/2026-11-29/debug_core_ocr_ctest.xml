@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Linux-c++"
+	tests="19"
+	failures="0"
+	disabled="0"
+	skipped="0"
+	hostname="d9e8446dcc5f"
+	time="3"
+	timestamp="2026-11-29T22:43:32"
+	>
+	<testcase name="unit.model_builder_legacy" classname="unit.model_builder_legacy" time="0.0138266" status="run">
+		<properties/>
+		<system-out>PASS: missing middle a inferred only as a geometry candidate
+PASS: lowercase OCR node label c normalized to C
+PASS: 2a:a split preserved and internal C label normalized
+</system-out>
+	</testcase>
+	<testcase name="unit.model_contract" classname="unit.model_contract" time="0.0136181" status="run">
+		<properties/>
+		<system-out>PASS: canonical expressions and unsupported input
+PASS: unknown OCR parameters stay unknown
+PASS: colocated loads and length conservation
+PASS: positive overlap and reversed interval
+PASS: matching-neighbor inference and provenance
+PASS: unequal pixel segments
+PASS: unlinked support
+PASS: formula specificity
+PASS: empty data and invalid source indices
+</system-out>
+	</testcase>
+	<testcase name="unit.checks_active_in_release" classname="unit.checks_active_in_release" time="0.0127743" status="run">
+		<properties/>
+		<system-out>/workspace/scratch/d0d1900dfec2/ImageRecognition_V0.8.3/tests/model_contract_test.cpp:207: false
+</system-out>
+	</testcase>
+	<testcase name="unit.vision_contract" classname="unit.vision_contract" time="0.0267526" status="run">
+		<properties/>
+		<system-out>Synthetic beam endpoints: [26, 60] -&gt; [218, 60]
+Synthetic beam endpoints: [26, 60] -&gt; [218, 60]
+Synthetic beam endpoints: [26, 60] -&gt; [218, 60]
+PASS: empty vision inputs and independent gray/BGR/BGRA beam, no invented supports/loads
+</system-out>
+	</testcase>
+	<testcase name="unit.quality_gate_contract" classname="unit.quality_gate_contract" time="0.09246" status="run">
+		<properties/>
+		<system-out>KNOWN DEFECT EXAMPLE at /field
+NEW QUALITY MISMATCH at /field
+NEW QUALITY MISMATCH at /field
+NEW QUALITY MISMATCH at /another_field
+PASS: known-issue exceptions require the exact case, field and observed value
+</system-out>
+	</testcase>
+	<testcase name="integration.infrastructure" classname="integration.infrastructure" time="0.0262945" status="run">
+		<properties/>
+		<system-out>Error opening data file /tmp/infrastructure_test-luKDNS/eng.traineddata
+Please make sure the TESSDATA_PREFIX environment variable is set to your "tessdata" directory.
+Failed loading language 'eng'
+Tesseract couldn't load any languages!
+PASS: immutable sample and historical output hashes
+PASS: empty input, blank image, invalid OCR data, partial exports, Unicode JSON and write failure
+</system-out>
+	</testcase>
+	<testcase name="integration.cli" classname="integration.cli" time="1.77925" status="run">
+		<properties/>
+		<system-out>PASS: CLI Unicode paths, JSON/PNG, OCR requirement and error exit codes
+</system-out>
+	</testcase>
+	<testcase name="regression.history.sample_01_simply_supported" classname="regression.history.sample_01_simply_supported" time="0.0198337" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="regression.local_reference.sample_01_simply_supported" classname="regression.local_reference.sample_01_simply_supported" time="0.0196384" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="integration.ocr.sample_01_simply_supported" classname="integration.ocr.sample_01_simply_supported" time="0.425166" status="run">
+		<properties/>
+		<system-out>Please call SetImage before SetSourceResolution.
+Estimating resolution as 545
+Estimating resolution as 832
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 5 blob text block, but using orientation anyway: 0
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=0
+</system-out>
+	</testcase>
+	<testcase name="regression.history.sample_02_overhanging_beam" classname="regression.history.sample_02_overhanging_beam" time="0.0199141" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="regression.local_reference.sample_02_overhanging_beam" classname="regression.local_reference.sample_02_overhanging_beam" time="0.0178988" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="integration.ocr.sample_02_overhanging_beam" classname="integration.ocr.sample_02_overhanging_beam" time="0.525749" status="run">
+		<properties/>
+		<system-out>Please call SetImage before SetSourceResolution.
+Estimating resolution as 681
+Estimating resolution as 1047
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 13 blob text block, but using orientation anyway: 0
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=0
+</system-out>
+	</testcase>
+	<testcase name="regression.history.sample_03_point_and_uniform" classname="regression.history.sample_03_point_and_uniform" time="0.0218002" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="regression.local_reference.sample_03_point_and_uniform" classname="regression.local_reference.sample_03_point_and_uniform" time="0.0198306" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="integration.ocr.sample_03_point_and_uniform" classname="integration.ocr.sample_03_point_and_uniform" time="0.401545" status="run">
+		<properties/>
+		<system-out>Please call SetImage before SetSourceResolution.
+Estimating resolution as 431
+Estimating resolution as 614
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 7 blob text block, but using orientation anyway: 0
+KNOWN DEFECT OCR-004 at /loads/2/magnitude_expression
+KNOWN DEFECT OCR-002 at /nodes/1/label
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=2
+</system-out>
+	</testcase>
+	<testcase name="regression.history.sample_04_cantilever" classname="regression.history.sample_04_cantilever" time="0.0196886" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="regression.local_reference.sample_04_cantilever" classname="regression.local_reference.sample_04_cantilever" time="0.0204121" status="run">
+		<properties/>
+		<system-out>PASS: frozen candidates rebuild the complete historical model_draft
+</system-out>
+	</testcase>
+	<testcase name="integration.ocr.sample_04_cantilever" classname="integration.ocr.sample_04_cantilever" time="0.506569" status="run">
+		<properties/>
+		<system-out>Please call SetImage before SetSourceResolution.
+Estimating resolution as 412
+Estimating resolution as 480
+Too few characters. Skipping this page
+OSD: Weak margin (0.00) for 8 blob text block, but using orientation anyway: 0
+PASS: real image workflow, references, geometry, quality gates and JSON output; known defects=0
+</system-out>
+	</testcase>
+</testsuite>

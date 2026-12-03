@@ -1,0 +1,51 @@
+{
+  "schema": "rod-studio",
+  "version": 3,
+  "name": "顺逆时针力偶示例",
+  "units": "m",
+  "forceUnits": "kN",
+  "nextNode": 3,
+  "nextMember": 2,
+  "nextLoad": 3,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N2",
+      "x": 6,
+      "y": 0,
+      "hinge": false,
+      "support": "roller"
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    }
+  ],
+  "loads": [
+    {
+      "id": "C1",
+      "type": "moment",
+      "memberId": "M1",
+      "t": 0.3333333333333333,
+      "mz": 10,
+      "splitSide": "start"
+    },
+    {
+      "id": "C2",
+      "type": "moment",
+      "memberId": "M1",
+      "t": 0.6666666666666666,
+      "mz": -8,
+      "splitSide": "end"
+    }
+  ]
+}

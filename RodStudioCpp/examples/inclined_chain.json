@@ -1,0 +1,56 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": -10,
+            "id": "P1",
+            "memberId": "M2",
+            "t": 0.5,
+            "type": "point"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        },
+        {
+            "a": "N2",
+            "b": "N3",
+            "id": "M2"
+        }
+    ],
+    "name": "斜向共线组合：内铰两侧整体内力图",
+    "nextLoad": 2,
+    "nextMember": 3,
+    "nextNode": 4,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "fixed",
+            "supportDirection": "left",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": true,
+            "id": "N2",
+            "support": null,
+            "x": 3,
+            "y": 4
+        },
+        {
+            "hinge": false,
+            "id": "N3",
+            "support": "roller",
+            "x": 6,
+            "y": 8
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 3
+}

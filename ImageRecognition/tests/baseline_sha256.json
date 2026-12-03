@@ -1,0 +1,13 @@
+{
+  "samples/sample_01_simply_supported.jpg": "70dfa39f4801ccdd1b35377abf66048129e2b4382229e90856b8f2ce513ca9fa",
+  "samples/sample_02_overhanging_beam.jpg": "af3d17f791233c4cf2a45d136537d4c1579b807c40f10c87187f42f64a3696b9",
+  "samples/sample_03_point_and_uniform.jpg": "57c75101c6737727c1742df64572b2c4ce3c25c07a544115d6a0c083d2f99239",
+  "samples/sample_04_cantilever.jpg": "4a778c8e15adae35ecae23338eb06d88e9649c6d8efab3cb2d5f20132896cfbd",
+  "baseline/v0.8.3/README.md": "9226ef2b3a075474734b34a6a825ca24d9012af9a124aa25f3fdcfb8c85181dd",
+  "baseline/v0.8.3/sample_01_simply_supported_model_draft.json": "e7208fd454f15eadadc881ac38fd2fb686c278e11ca611a57e5669994cbb6804",
+  "baseline/v0.8.3/sample_01_simply_supported_model_draft.png": "ccaed6c7098ad2e3bc96ca447cdfb64f8547feb0b31b9a3c12be96cc6df51b59",
+  "baseline/v0.8.3/sample_02_overhanging_beam_model_draft.json": "1729a5b617c759b15bac9cdff567d86b0dcd0be4147680e89234873c6b7b92f6",
+  "baseline/v0.8.3/sample_03_point_and_uniform_model_draft.json": "53480d767b42c86db3558c327f1b2f79954bd83810d736d8bdc53b714cfa2158",
+  "baseline/v0.8.3/sample_04_cantilever_model_draft.json": "5ac68cd74ebcd897782f7aac8893ac48af6fc33b619089b557e70ccc91521e35",
+  "baseline/v0.8.3/sample_04_cantilever_model_draft.png": "b15327e5048da954a89912f93185fd517c8685e2b0adc6daf1c9f510ef9e58dc"
+}

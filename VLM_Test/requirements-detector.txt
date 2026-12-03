@@ -1,0 +1,4 @@
+# PaddleOCR 文字检测模块的可选依赖
+# PaddlePaddle CPU 请由 setup_detector.ps1 从官方 CPU wheel 源安装。
+paddleocr>=3.3,<4
+numpy>=1.26,<3

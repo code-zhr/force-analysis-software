@@ -1,0 +1,61 @@
+{
+    "forceUnits": "kN",
+    "lengthParameter": "a",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": "-F",
+            "id": "P1",
+            "nodeId": "N2",
+            "type": "point"
+        },
+        {
+            "end": 1,
+            "id": "Q2",
+            "memberId": "M1",
+            "qx": 0,
+            "qy": "-q",
+            "start": 0,
+            "type": "uniform"
+        },
+        {
+            "id": "C3",
+            "memberId": "M1",
+            "mz": "C",
+            "splitSide": "start",
+            "t": 0.5,
+            "type": "moment"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        }
+    ],
+    "name": "斜杆：符号长度与混合荷载",
+    "nextLoad": 4,
+    "nextMember": 2,
+    "nextNode": 3,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "fixed",
+            "supportDirection": "left",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N2",
+            "support": null,
+            "x": 3,
+            "y": 4
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 5
+}

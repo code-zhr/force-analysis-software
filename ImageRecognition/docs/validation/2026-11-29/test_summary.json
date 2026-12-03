@@ -1,0 +1,278 @@
+{
+  "release_ocr": {
+    "registered": 24,
+    "passed": 24,
+    "failed": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "unit.model_builder_legacy",
+        "status": "passed"
+      },
+      {
+        "name": "unit.model_contract",
+        "status": "passed"
+      },
+      {
+        "name": "unit.checks_active_in_release",
+        "status": "passed"
+      },
+      {
+        "name": "unit.vision_contract",
+        "status": "passed"
+      },
+      {
+        "name": "unit.quality_gate_contract",
+        "status": "passed"
+      },
+      {
+        "name": "integration.infrastructure",
+        "status": "passed"
+      },
+      {
+        "name": "integration.cli",
+        "status": "passed"
+      },
+      {
+        "name": "integration.gui_startup",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "regression.exact.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "regression.exact.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "regression.exact.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_04_cantilever",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_04_cantilever",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_04_cantilever",
+        "status": "passed"
+      },
+      {
+        "name": "regression.exact.sample_04_cantilever",
+        "status": "passed"
+      }
+    ]
+  },
+  "release_no_ocr": {
+    "registered": 20,
+    "passed": 16,
+    "failed": 0,
+    "skipped": 4,
+    "tests": [
+      {
+        "name": "unit.model_builder_legacy",
+        "status": "passed"
+      },
+      {
+        "name": "unit.model_contract",
+        "status": "passed"
+      },
+      {
+        "name": "unit.checks_active_in_release",
+        "status": "passed"
+      },
+      {
+        "name": "unit.vision_contract",
+        "status": "passed"
+      },
+      {
+        "name": "unit.quality_gate_contract",
+        "status": "passed"
+      },
+      {
+        "name": "integration.infrastructure",
+        "status": "passed"
+      },
+      {
+        "name": "integration.cli",
+        "status": "passed"
+      },
+      {
+        "name": "integration.gui_startup",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_01_simply_supported",
+        "status": "skipped"
+      },
+      {
+        "name": "regression.history.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_02_overhanging_beam",
+        "status": "skipped"
+      },
+      {
+        "name": "regression.history.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_03_point_and_uniform",
+        "status": "skipped"
+      },
+      {
+        "name": "regression.history.sample_04_cantilever",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_04_cantilever",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_04_cantilever",
+        "status": "skipped"
+      }
+    ]
+  },
+  "debug_core_ocr": {
+    "registered": 19,
+    "passed": 19,
+    "failed": 0,
+    "skipped": 0,
+    "tests": [
+      {
+        "name": "unit.model_builder_legacy",
+        "status": "passed"
+      },
+      {
+        "name": "unit.model_contract",
+        "status": "passed"
+      },
+      {
+        "name": "unit.checks_active_in_release",
+        "status": "passed"
+      },
+      {
+        "name": "unit.vision_contract",
+        "status": "passed"
+      },
+      {
+        "name": "unit.quality_gate_contract",
+        "status": "passed"
+      },
+      {
+        "name": "integration.infrastructure",
+        "status": "passed"
+      },
+      {
+        "name": "integration.cli",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_01_simply_supported",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_02_overhanging_beam",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_03_point_and_uniform",
+        "status": "passed"
+      },
+      {
+        "name": "regression.history.sample_04_cantilever",
+        "status": "passed"
+      },
+      {
+        "name": "regression.local_reference.sample_04_cantilever",
+        "status": "passed"
+      },
+      {
+        "name": "integration.ocr.sample_04_cantilever",
+        "status": "passed"
+      }
+    ]
+  }
+}

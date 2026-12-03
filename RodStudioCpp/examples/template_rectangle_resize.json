@@ -1,0 +1,64 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        },
+        {
+            "a": "N2",
+            "b": "N3",
+            "id": "M2"
+        },
+        {
+            "a": "N3",
+            "b": "N4",
+            "id": "M3"
+        },
+        {
+            "a": "N4",
+            "b": "N1",
+            "id": "M4"
+        }
+    ],
+    "name": "4 × 3 矩形 · 选择移动后拖边调整",
+    "nextLoad": 1,
+    "nextMember": 5,
+    "nextNode": 5,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": null,
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N2",
+            "support": null,
+            "x": 4,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N3",
+            "support": null,
+            "x": 4,
+            "y": 3
+        },
+        {
+            "hinge": false,
+            "id": "N4",
+            "support": null,
+            "x": 0,
+            "y": 3
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 3
+}

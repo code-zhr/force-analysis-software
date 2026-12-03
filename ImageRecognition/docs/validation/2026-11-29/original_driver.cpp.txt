@@ -1,0 +1,24 @@
+#include "mainwindow.h"
+#include <QApplication>
+#include <QDir>
+#include <opencv2/imgcodecs.hpp>
+#include <iostream>
+int main(int argc, char **argv) {
+    QApplication app(argc, argv);
+    if (argc != 3) return 2;
+    QDir().mkpath(QString::fromLocal8Bit(argv[2]));
+    MainWindow window;
+    window.show();
+    app.processEvents();
+    const auto files = QDir(QString::fromLocal8Bit(argv[1])).entryList({"*.jpg"}, QDir::Files, QDir::Name);
+    for (const auto &file : files) {
+        const auto input = QDir(QString::fromLocal8Bit(argv[1])).filePath(file);
+        window.originalImage_ = cv::imread(input.toStdString());
+        window.currentFilePath_ = input;
+        window.generateModelDraft();
+        const auto output = QDir(QString::fromLocal8Bit(argv[2])).filePath(file + ".json");
+        if (!window.writeJson(output)) return 3;
+        cv::imwrite(QDir(QString::fromLocal8Bit(argv[2])).filePath(file + ".png").toStdString(), window.currentPreview_);
+        std::cout << file.toStdString() << " OCR=" << window.hasOcrAnalysis_ << " nodes=" << window.modelDraft_.nodes.size() << " members=" << window.modelDraft_.members.size() << std::endl;
+    }
+}

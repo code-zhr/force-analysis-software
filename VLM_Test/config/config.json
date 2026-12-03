@@ -1,0 +1,11 @@
+{
+  "ollama_url": "http://127.0.0.1:11434",
+  "default_model": "qwen3-vl:2b-instruct",
+  "timeout_seconds": 900,
+  "temperature": 0.1,
+  "text_detector": {
+    "model_name": "PP-OCRv5_server_det",
+    "device": "cpu",
+    "cpu_threads": 6
+  }
+}

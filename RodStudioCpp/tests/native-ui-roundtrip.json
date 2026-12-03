@@ -1,0 +1,91 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+        {
+            "id": "C1",
+            "memberId": "M5",
+            "mz": -12.5,
+            "splitSide": "start",
+            "t": 0.5000000050311999,
+            "type": "moment"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        },
+        {
+            "a": "N2",
+            "b": "N3",
+            "id": "M2"
+        },
+        {
+            "a": "N3",
+            "b": "N4",
+            "id": "M3"
+        },
+        {
+            "a": "N4",
+            "b": "N5",
+            "id": "M4"
+        },
+        {
+            "a": "N2",
+            "b": "N6",
+            "id": "M5"
+        }
+    ],
+    "name": "三铰刚架示例",
+    "nextLoad": 2,
+    "nextMember": 6,
+    "nextNode": 7,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "pin",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N2",
+            "support": null,
+            "x": 0,
+            "y": 4
+        },
+        {
+            "hinge": true,
+            "id": "N3",
+            "support": null,
+            "x": 3,
+            "y": 4
+        },
+        {
+            "hinge": false,
+            "id": "N4",
+            "support": null,
+            "x": 6,
+            "y": 4
+        },
+        {
+            "hinge": false,
+            "id": "N5",
+            "support": "pin",
+            "x": 6,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N6",
+            "support": null,
+            "x": 2,
+            "y": 5
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 3
+}

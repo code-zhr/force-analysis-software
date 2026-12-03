@@ -1,0 +1,13 @@
+{
+  "description": "V0.3 OCR 回归测试人工核对文字基准（来自任务书「标准测试文字」）。",
+  "images": {
+    "sample_01_simply_supported": ["qa²", "q", "a", "3a", "i)"],
+    "sample_02_overhanging_beam": ["A", "B", "C", "D", "q", "F=qa", "M_c=qa²", "a", "a", "a", "f)"],
+    "sample_03_point_and_uniform": ["A", "B", "C", "D", "qa", "qa²", "q", "a", "a", "a"],
+    "sample_04_cantilever": ["A", "B", "C", "q", "qa²", "2a", "a"],
+    "hinge_01_book065_pdf078": ["A", "B", "C", "D", "q", "M", "2m", "2m", "2m", "2m", "(c)"],
+    "hinge_02_book101_pdf114": ["A", "B", "C", "qa", "q", "a", "2a", "3a", "(k)"],
+    "simple_hinge_03_book181_fig7_44f": ["A", "B", "C", "2 kN/m", "40 kN", "4m", "2m", "2m", "(f)"],
+    "simple_hinge_05_nptel_example5_2": ["A", "B", "C", "P", "a", "b", "Figure 5.3(a)"]
+  }
+}

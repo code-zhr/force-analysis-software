@@ -1,0 +1,51 @@
+# ---- 构建产物 ----
+build-image-edition/
+build*/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+
+# ---- 编译中间文件 ----
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.user
+*.suo
+
+# ---- Python 虚拟环境与缓存 ----
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ---- VLM_Test 识别结果输出 ----
+VLM_Test/results/
+results/
+
+# ---- 模型权重 / 大文件（不随源码入库） ----
+*.weights
+*.pt
+*.onnx
+*.safetensors
+*.gguf
+
+# ---- IDE / 编辑器 ----
+.idea/
+.vscode/
+*.swp
+*~
+
+# ---- 系统文件 ----
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,52 @@
+{
+  "ollama_url": "http://127.0.0.1:11434",
+  "ollama_model": "qwen3-vl:2b-instruct",
+  "temperature": 0.0,
+  "timeout_seconds": 900,
+
+  "detector": {
+    "model_name": "PP-OCRv5_server_det",
+    "device": "cpu",
+    "cpu_threads": 6,
+    "limit_side_len": 1536,
+    "limit_type": "max",
+    "thresh": 0.3,
+    "box_thresh": 0.3,
+    "unclip_ratio": 1.6,
+    "pre_scale": {
+      "enabled": false,
+      "min_long_side": 1100,
+      "max_scale": 4.0
+    }
+  },
+
+  "recognizer": {
+    "model_name": "PP-OCRv5_server_rec",
+    "device": "cpu",
+    "cpu_threads": 6
+  },
+
+  "postprocess": {
+    "dedupe_iou": 0.75,
+    "dedupe_contain": 0.9,
+    "split_min_aspect": 3.0,
+    "split_ink_threshold": 170
+  },
+
+  "crop": {
+    "min_pad": 6,
+    "pad_ratio_x": 0.15,
+    "pad_ratio_y": 0.35,
+    "target_min_side": 256,
+    "max_scale": 12.0,
+    "max_pixel_side": 1400,
+    "margin": 24
+  },
+
+  "recognition": {
+    "paddle_high_confidence": 0.85,
+    "paddle_low_confidence": 0.45,
+    "use_qwen": true,
+    "math_markers": ["²", "³", "⁴", "⁰", "¹", "⁵", "⁶", "⁷", "⁸", "⁹", "=", "_", "/", "×", "·", "°", "√", "(", ")"]
+  }
+}

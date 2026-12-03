@@ -1,0 +1,43 @@
+{
+  "schema": "rod-studio",
+  "version": 4,
+  "name": "符号示例：力偶 q*a^2",
+  "units": "m",
+  "forceUnits": "kN",
+  "nextNode": 3,
+  "nextMember": 2,
+  "nextLoad": 2,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N2",
+      "x": 6,
+      "y": 0,
+      "hinge": false,
+      "support": "roller"
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    }
+  ],
+  "loads": [
+    {
+      "id": "C1",
+      "type": "moment",
+      "memberId": "M1",
+      "t": 0.5,
+      "mz": "q*a^2",
+      "splitSide": "start"
+    }
+  ]
+}

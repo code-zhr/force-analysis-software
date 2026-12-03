@@ -1,0 +1,411 @@
+{
+  "application_version": "0.8.4",
+  "legacy_json_version": "0.8.3",
+  "source_commit": "6ba0d347b0018315b04b394f159c77967c535ea7",
+  "original_commit": "390eff9",
+  "files": {
+    ".gitignore": "5281eb97f8b998056068000a2a8b381be2d4bdf48f3c0df57ffcfc4d5767b815",
+    "AGENTS.md": "54a6f796c7db9313150e70bd7e151d1b42d11f6a4f913829092b924a582a5bb3",
+    "CMakeLists.txt": "a80c7044ba2917130325f9b38aa9712bde45c28e4496e845ddfd5fa4a7475de8",
+    "PROJECT_HANDOFF.md": "e8afbdb32c431566da5526dff8610e38b36f8ce98f66eff9982032e22a40f9b3",
+    "README.md": "1a7620fc5584351a275fb24da15e60175258fda56580ce44c52a1800777ebfb8",
+    "START_HERE.md": "8c4f0a762837ddb64a97f2f979738dd932a0a333032b7f2f66bf52209fc3b689",
+    "baseline/v0.8.3/README.md": "9226ef2b3a075474734b34a6a825ca24d9012af9a124aa25f3fdcfb8c85181dd",
+    "baseline/v0.8.3/sample_01_simply_supported_model_draft.json": "e7208fd454f15eadadc881ac38fd2fb686c278e11ca611a57e5669994cbb6804",
+    "baseline/v0.8.3/sample_01_simply_supported_model_draft.png": "ccaed6c7098ad2e3bc96ca447cdfb64f8547feb0b31b9a3c12be96cc6df51b59",
+    "baseline/v0.8.3/sample_02_overhanging_beam_model_draft.json": "1729a5b617c759b15bac9cdff567d86b0dcd0be4147680e89234873c6b7b92f6",
+    "baseline/v0.8.3/sample_03_point_and_uniform_model_draft.json": "53480d767b42c86db3558c327f1b2f79954bd83810d736d8bdc53b714cfa2158",
+    "baseline/v0.8.3/sample_04_cantilever_model_draft.json": "5ac68cd74ebcd897782f7aac8893ac48af6fc33b619089b557e70ccc91521e35",
+    "baseline/v0.8.3/sample_04_cantilever_model_draft.png": "b15327e5048da954a89912f93185fd517c8685e2b0adc6daf1c9f510ef9e58dc",
+    "build_and_run.ps1": "99ed541af05e7f3169d8f81be83edd495fc760f90aa66ea65989d92d2c400652",
+    "docs/PROTOTYPE_CHECK.md": "85adfea70f1336ed797a2b8c8d366d2d49344acd0bb89a42f735c161cac35a61",
+    "docs/TESTING.md": "174da68a9afdabb20cc0ec67e54d2ff5e5ec6600f08701c13c9d809af2a616b7",
+    "docs/TEST_NOTES.md": "4efebff017341a0c091f2f0c0a1e09cf3372c8f283a7708fbb0d325b602786b8",
+    "docs/V02_CHANGELOG.md": "137b1541019317f947fe469c03bf19c4dac6cf5e45ff58dcce00fb0929383135",
+    "docs/V02_TEST_NOTES.md": "a012cf49dc5650c586e7595a40d811244a1fd11e079eb30291d03ecf270d1cf6",
+    "docs/V03_CHANGELOG.md": "2081404f9fd8570821bb7bdb1b629c13aa5d7ca66197ff399a6982f710124826",
+    "docs/V03_TEST_PLAN.md": "ac1c83d69fbe8ddc61794463cbfd1f4d875999a3e6b607b21150efc48f022714",
+    "docs/V04_BUILD_FIX.md": "e1bdc57041637fff5a23323f1cbb15d52c383c832066f64652aa2d51faa1fd37",
+    "docs/V04_CHANGELOG.md": "9605047a169bbefbda8676458cb39760cf752b6f672801c764426f8c74c00eb1",
+    "docs/V04_TEST_PLAN.md": "91a64d72c862a5ed03eb89c66fe97c905912fd2d5375b0b995d2dde0d130822c",
+    "docs/V05_ALGORITHM_CHECK.md": "6634f95d36784c5dbc8aa08f407cefb8994b19908edb4789577a0e8fdf3726a3",
+    "docs/V05_CHANGELOG.md": "f5010aaaa232e58e7e7f7d039c5bde3644eea6cc1005944cc6856208c3679cf9",
+    "docs/V05_TEST_PLAN.md": "4cd0d061f901f35cacf1065d963576964104507a22040f654b594eeec7eb94fd",
+    "docs/V06_CHANGELOG.md": "884b78f9dbc02fcacf64fce63e26f1c3b6a9663a8eefdf53a18ba9baf3a41dee",
+    "docs/V06_TEST_PLAN.md": "daf42b8328fbbea092e7477043cfd24458da110e010b3b654af4f943edbb8648",
+    "docs/V06_VALIDATION_STATUS.md": "af652cff402dc2511abf03bbc9b95225093bb2eadb1d5f8c4bc7ccb41b1bcd4c",
+    "docs/V071_BUILD_FIX.md": "83051065798ed4b6b8122b603e19e96af56755c2065c17f207fe184925bf817f",
+    "docs/V072_CHANGELOG.md": "4fb8724fd4dc5fab1572b8d1d438bcfbe06f6617139c40e6883fbeb4f9440341",
+    "docs/V073_CHANGELOG.md": "b9f3bceba154b49a2f58e9efd1e79ba261138d96b1e503a9f0c7ecfff91d3973",
+    "docs/V074_CHANGELOG.md": "e5c094f5f97fcfe1974177ef0e39f65a21e2ea29eb774dc59ad8f18afdf4d5e4",
+    "docs/V074_TEST_PLAN.md": "cfd8671a722d1794729f19f022b0934cbf08dab84ea6303c07b571baa9310010",
+    "docs/V0751_BUILD_FIX.md": "7fce7cb7ec09efc8119e3382c62bc0658787e716afa41529ac554fde4bb86067",
+    "docs/V0752_TESSDATA_PATH_FIX.md": "8d317b07c464fbec6bada8e36dc8a415c3aba75bc5d6a0ea434ced5dc6058b9f",
+    "docs/V0753_SUPERSCRIPT_DISPLAY.md": "4aa3ab9e6f495e0d61d514ca4523655eddeea846ca74a58607e7aff268f37646",
+    "docs/V075_CHANGELOG.md": "b5c3ba8f25aaeb01443689f9a6dc017a7e6f05e461e1b724a0d4099c79ded9fd",
+    "docs/V075_TEST_PLAN.md": "052798d4b1c898c7890cb1387c78e999025fb4337de86d8075abed189cce462d",
+    "docs/V07_CHANGELOG.md": "baf18c26d9ac7bf40cc3d5a42e79bf46a0df02a466efe3fce4343923054d7d9d",
+    "docs/V07_OCR_PRECHECK.md": "696e877f6a7fab3751f02060106492a0b08be57c91f138f4e8fb021b555307f8",
+    "docs/V07_TEST_PLAN.md": "8e2d5644680ad1ee0f4bb4b2cc0b3bad9f0fdceffe80cecfa960105396c5357c",
+    "docs/V080_CHANGELOG.md": "85124d7ac3423e0a7495c92fd581cd43cfb5ea28c889c86a2e9a0d55ef2e657a",
+    "docs/V080_TEST_PLAN.md": "5571b1da2c0e5f5ee9475248d3969f060c682c4897115eafadf0f58617a649e0",
+    "docs/V081_CHANGELOG.md": "dbfa2bb6d457d61f0a10789b46c608b3f7b72945821304f940464a6d7e357294",
+    "docs/V081_TEST_PLAN.md": "b3d033d247ddf29fabe028204d472dc7e548521c10995ef18f7a011471a2b832",
+    "docs/V082_CHANGELOG.md": "d197a58ca607c3c38e9b8af6ccb1bb047ac4b7fc200463abee950f9d8d1a6f5b",
+    "docs/V082_TEST_PLAN.md": "bf32b04f9a742b08e880609c33f79b6d28c17a56ff5a163ea6153a0df5697c72",
+    "docs/V083_CHANGELOG.md": "a039dd2c0754c651d8bcfca9be68c6c52ba6f7880ad1af9145ac5cce97b56c8d",
+    "docs/V083_TEST_PLAN.md": "139ddc2e609c403b0657202f42d6136b9de968355b7844b68b5cd07296bc84ed",
+    "docs/V083_VALIDATION.md": "6b578829ff2d2df98c7c77ad34521e94a467a213e5e3cc885acd085990b8496d",
+    "docs/V084_ARCHITECTURE_REVIEW.md": "1fa53879b152a40625710d2b5afe9f665819c5687b9f9abf9336c894f49e226b",
+    "docs/V084_A_CHECKPOINT.md": "3e146651a44691ad0dbeb8706e92385c353fa6317b5cae21df8fa300229f1f7a",
+    "docs/V084_MINIMAL_REFACTOR_PLAN.md": "d02bc2a496bf431345e613205902108dd0dc84c669a579ff339f27248da44671",
+    "docs/V084_VALIDATION.md": "c1531b7b649d1e857fbc89d337d31745c6ff1a0f95639fcea0a8ffae913814c7",
+    "docs/architecture/FUNCTIONS_V083.md": "910cfb8d68b1a9646fede7b5162f9e01c5bc8b0c0b642456bd36547bce554716",
+    "docs/architecture/FUNCTIONS_V084.md": "ba45d4f60df6db84f029ba1377276b50ed8da7246ee07ca1ae5426351e6fff84",
+    "docs/prototype_previews/sample_01_preview.png": "e0abf94280a1e3140476f8f569321eaeeb2ce6e04bf9a4a12e3c5a9525c9d085",
+    "docs/prototype_previews/sample_02_preview.png": "ce2895890ad6ae2382ab1e1b8da503119e269ee64297203f5ad90e77652f84a5",
+    "docs/prototype_previews/sample_03_preview.png": "17349941a3e6480508e4c6f9930a078b3f261cc21d44fdedb19f8e574b6ac3c7",
+    "docs/prototype_previews/sample_04_preview.png": "a695e9104782267c3b545a969b9db60d16209291d7f63c9963f530e1dd30ed65",
+    "docs/v02_previews/sample_01_simply_supported_structure.png": "b84f3303822728b7864ba247c1071ad5b650fce08997fbe78a1c7c3c955b3be3",
+    "docs/v02_previews/sample_02_overhanging_beam_structure.png": "86cf8d86478f78336d6c06836ab680bb5b7a96bd4da238e2b6de065dce706d4b",
+    "docs/v02_previews/sample_03_point_and_uniform_structure.png": "b8f49f01435d21bff407473db5351ab7147e6e2973f96d5a260360e30ce0ebe1",
+    "docs/v02_previews/sample_04_cantilever_structure.png": "1714deef8fd6ef6c4034bbcba1dbadacfc8bd40ee0c38c1e4641aec3610cdec9",
+    "docs/validation/2026-11-29/debug_core_ocr_ctest.xml": "5ff06616ceb37d23a6a9e76687d7cca540d3d7dd9258e528a79e7df526b0d791",
+    "docs/validation/2026-11-29/original_driver.cpp.txt": "8d3b6e1e82300d1acf9debc6497235eb6cefa7a0b3911b541c41c3f07c772ee9",
+    "docs/validation/2026-11-29/original_driver_cmake.txt": "14fa4064d756cfee267cd4de43c97c84bc3be6adcaee4e45643302792e008034",
+    "docs/validation/2026-11-29/original_environment.json": "63f75e9c1efb7c004c4a5ab3d5d008472f81e1b83fc87ccb51df4bf92e9580dd",
+    "docs/validation/2026-11-29/original_ocr_run.log": "8acb83c3155b0f5569480c19ada51228f012eac19d192ddcf2c76c0c89bb0f33",
+    "docs/validation/2026-11-29/previews/sample_01_simply_supported.png": "a7ac1a8e37bf36c729f78ddb901a58ced4ddc6859164ad4eeabf309647bef246",
+    "docs/validation/2026-11-29/previews/sample_02_overhanging_beam.png": "455e85d5ceeffe479fdf9808f9f076240b03e62a2884778fe9e0c3b45d8f8323",
+    "docs/validation/2026-11-29/previews/sample_03_point_and_uniform.png": "4ac2af6da3a28bcea751b373d7a40862a743efd19b6c2ab90ff51fc4c1a3296e",
+    "docs/validation/2026-11-29/previews/sample_04_cantilever.png": "81e82cefef3012d8b12a77f0c1aec6e41f18a2c93449d0915a89444c6e1e0790",
+    "docs/validation/2026-11-29/refactor_comparison.json": "fdf8730f2c7e2ab9f085a4e6e8e83c8528748ac7d874bb6bbafa08a127ec9077",
+    "docs/validation/2026-11-29/release_no_ocr_ctest.xml": "e6f2d184ad4eebd633892052f5e565d45c43b553ab0cb4d7898aee5c43012e99",
+    "docs/validation/2026-11-29/release_ocr_ctest.xml": "8053416bc35d707f62867c219056a03d21f49dba1fffb2c7e386c2c1c775ccb9",
+    "docs/validation/2026-11-29/sample_01_simply_supported_quality.json": "c0650eab7a1e9d61bed7365bfe46ea2c7d26efd31de84d88db94c1de02ce7ca9",
+    "docs/validation/2026-11-29/sample_02_overhanging_beam_quality.json": "d6222c50e7ee920e2ac69706004ba82138a32301a7bca0c13ce996575c6c3dfa",
+    "docs/validation/2026-11-29/sample_03_point_and_uniform_quality.json": "6b98c453a70f5cfcb2311b5163831a85b5136ea8b08244d4d8d77a50cd8bc711",
+    "docs/validation/2026-11-29/sample_04_cantilever_quality.json": "6b9bc7c1580d8a084cb4db02fbc33ce96438d09408833420b35fdd0b3efc1cbc",
+    "docs/validation/2026-11-29/source_immutability.json": "3cb41a9e88e5a6ba1d179df475609ac10ffc88d42d0795901aabc6def9185262",
+    "docs/validation/2026-11-29/test_summary.json": "608aca751ec5dcdf4c135f4fae57bf2dc488a30909a0fb3b5a159fda97e7b9ee",
+    "history/README.md": "9f14a1d9efeae616906e13e5926c816d1287375f3e6c0762c5346a4139ea9946",
+    "references/RodStudioCpp_v0.18.0_historical_source.zip": "c272df3b7483d33e839228f9ee2894176a0c74803e99b4e895b57ec557ad2056",
+    "samples/sample_01_simply_supported.jpg": "70dfa39f4801ccdd1b35377abf66048129e2b4382229e90856b8f2ce513ca9fa",
+    "samples/sample_02_overhanging_beam.jpg": "af3d17f791233c4cf2a45d136537d4c1579b807c40f10c87187f42f64a3696b9",
+    "samples/sample_03_point_and_uniform.jpg": "57c75101c6737727c1742df64572b2c4ce3c25c07a544115d6a0c083d2f99239",
+    "samples/sample_04_cantilever.jpg": "4a778c8e15adae35ecae23338eb06d88e9649c6d8efab3cb2d5f20132896cfbd",
+    "src/application/recognition_workflow.cpp": "97179887d3b3a26db5472fcdb20af06990381cdca83da33333364d2098ad6c3b",
+    "src/application/recognition_workflow.h": "f011b7ee59ae45b1ce16e2203e246506c8cd46f5c800588fd145a53c2a35b9ba",
+    "src/cli/main.cpp": "2fc820158695e3f272d59d1d3dd7e279a2adc2c8d4248b8b289580300bc41526",
+    "src/infrastructure/result_json.cpp": "59eec0d2973b0ce7dbb6f7cf341ae6a2053155458f7c58a33060faa928a97a2a",
+    "src/infrastructure/result_json.h": "cdf71757ab366247f7fd8b0a3aec300398665b524c5ee745a3df36f639117cc3",
+    "src/main.cpp": "0e4489e05ef40b143ca82b0ec949aedb99da11ae0fa635332378bb49ca266c95",
+    "src/mainwindow.cpp": "058d77ba15081d7d8d974d20b6aaf7e9b1ef76d2363b6d0fd1fc66a171b58213",
+    "src/mainwindow.h": "94ec3f7a1efa4b28b7a809ba3249ce82887e9de5c41d8dd00f0672ed5c58f3d5",
+    "src/model.cpp": "616a7803718daa722fd04d01b6ca0e5e319f48f5de68e410476ae615b058b2ae",
+    "src/model.h": "e26ceda1472c1299d6a9481d2de6398086b0e2afe6d8926b5d09bcc571feb3af",
+    "src/vision.cpp": "7e04dffebbdeac20606b7f8fff15b7203be967d11da112383ca3062a91be822e",
+    "src/vision.h": "56c01df28c7b82f54b1c7738e84cc6cc73aa647dacfc9624f07b51686c3ef7f4",
+    "tests/annotations/sample_01_simply_supported.json": "e3a37462549193e7deb38176eb80adb035c77e053eeeb7a522c552fec213f2ca",
+    "tests/annotations/sample_02_overhanging_beam.json": "ce5206246238c994534179c91eb0aac42de667a4ea3d059de3e5722d093134a6",
+    "tests/annotations/sample_03_point_and_uniform.json": "c0f34b0e115703e4d338a6fafbff0c4c16d6b5e99c29fa337bc930121a58963c",
+    "tests/annotations/sample_04_cantilever.json": "f47f7f7cd9b780d114e462d039abf5b1d5b7ecacd32b0486be49b0adcc096e56",
+    "tests/baseline_sha256.json": "83212ebb783fdbf13c62ded16589c6a296e8bfa6482322b8e42530c5abadf00e",
+    "tests/cli_contract_test.cpp": "51f46a6c19891ef5166ac788c2bda2af619589b7e106e2ef0e4943f79be83e1d",
+    "tests/fixture_replay_test.cpp": "3a79fdff8f5093ad8f9b7da1576a8fb1e726f1d2b60c84f3971b17a693d20880",
+    "tests/gui_smoke_test.cpp": "3bf0f3416d4815af25686b7fbb024e698a57aa89249b36ff25dade5717ea15a1",
+    "tests/infrastructure_test.cpp": "de3a87c9c1ba20034afbb1b26111d981f8632437ab06cc1ef9aabb56429099cf",
+    "tests/json_test_support.h": "13a9d042dafd9e6eda5e44b92ffc5e726dc50cf9e5bfa8428a0d3e7220f8fae9",
+    "tests/known_issues.json": "d7676a2f119748f610d4cd71ac0d3bfaeb9d85d72c11728e5415a8d3cd58a008",
+    "tests/model_builder_v083_test.cpp": "d7ad680f63535a81644c4708d743269c7f4229d4aed65b4a975ee02cc3725ad2",
+    "tests/model_contract_test.cpp": "2785572b1c28dc955061feee21bb4ee7c3ff4981e09f4d7ca66a312d94687d48",
+    "tests/pipeline_regression_test.cpp": "8a58beb1be276df8e02efbeb44c6180dd07496dac1faea2855809ce050ef3a9c",
+    "tests/reference/v083-linux/environment.json": "63f75e9c1efb7c004c4a5ab3d5d008472f81e1b83fc87ccb51df4bf92e9580dd",
+    "tests/reference/v083-linux/sample_01_simply_supported.json": "81593895abafc16174731f3c76b6744c955e354435c765c63cc4bbdc8e07a613",
+    "tests/reference/v083-linux/sample_02_overhanging_beam.json": "a42f6c2fec8286d19b3c4624cffe92d4f77895ff8eb122efcbddc399cc4a5572",
+    "tests/reference/v083-linux/sample_03_point_and_uniform.json": "8383e188fe0a9294f1e42962d7a2e1c525946e07fcece24c1fd67658024a7ab0",
+    "tests/reference/v083-linux/sample_04_cantilever.json": "c2cf9b76a1366229a83a9a9b49fcc9eb008d190dcb9446e518637da0704e3bd1",
+    "tests/test_support.h": "2f038cf9580c2c621fd311f85406e3066ee4c44ff8b9131df25b19f4e4c966bd",
+    "tests/vision_contract_test.cpp": "cb27c54dd73bfaa517bfe00f3d1efafac78b3d96b7599370e54363dccd3de901",
+    "tools/architecture_inventory.py": "064a5413e08f838e28ea00c37260bb3b4b913818545eb7d5c37a2e654b9dc053"
+  },
+  "test_summary": {
+    "release_ocr": {
+      "registered": 24,
+      "passed": 24,
+      "failed": 0,
+      "skipped": 0,
+      "tests": [
+        {
+          "name": "unit.model_builder_legacy",
+          "status": "passed"
+        },
+        {
+          "name": "unit.model_contract",
+          "status": "passed"
+        },
+        {
+          "name": "unit.checks_active_in_release",
+          "status": "passed"
+        },
+        {
+          "name": "unit.vision_contract",
+          "status": "passed"
+        },
+        {
+          "name": "unit.quality_gate_contract",
+          "status": "passed"
+        },
+        {
+          "name": "integration.infrastructure",
+          "status": "passed"
+        },
+        {
+          "name": "integration.cli",
+          "status": "passed"
+        },
+        {
+          "name": "integration.gui_startup",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "regression.exact.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "regression.exact.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "regression.exact.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_04_cantilever",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_04_cantilever",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_04_cantilever",
+          "status": "passed"
+        },
+        {
+          "name": "regression.exact.sample_04_cantilever",
+          "status": "passed"
+        }
+      ]
+    },
+    "release_no_ocr": {
+      "registered": 20,
+      "passed": 16,
+      "failed": 0,
+      "skipped": 4,
+      "tests": [
+        {
+          "name": "unit.model_builder_legacy",
+          "status": "passed"
+        },
+        {
+          "name": "unit.model_contract",
+          "status": "passed"
+        },
+        {
+          "name": "unit.checks_active_in_release",
+          "status": "passed"
+        },
+        {
+          "name": "unit.vision_contract",
+          "status": "passed"
+        },
+        {
+          "name": "unit.quality_gate_contract",
+          "status": "passed"
+        },
+        {
+          "name": "integration.infrastructure",
+          "status": "passed"
+        },
+        {
+          "name": "integration.cli",
+          "status": "passed"
+        },
+        {
+          "name": "integration.gui_startup",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_01_simply_supported",
+          "status": "skipped"
+        },
+        {
+          "name": "regression.history.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_02_overhanging_beam",
+          "status": "skipped"
+        },
+        {
+          "name": "regression.history.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_03_point_and_uniform",
+          "status": "skipped"
+        },
+        {
+          "name": "regression.history.sample_04_cantilever",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_04_cantilever",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_04_cantilever",
+          "status": "skipped"
+        }
+      ]
+    },
+    "debug_core_ocr": {
+      "registered": 19,
+      "passed": 19,
+      "failed": 0,
+      "skipped": 0,
+      "tests": [
+        {
+          "name": "unit.model_builder_legacy",
+          "status": "passed"
+        },
+        {
+          "name": "unit.model_contract",
+          "status": "passed"
+        },
+        {
+          "name": "unit.checks_active_in_release",
+          "status": "passed"
+        },
+        {
+          "name": "unit.vision_contract",
+          "status": "passed"
+        },
+        {
+          "name": "unit.quality_gate_contract",
+          "status": "passed"
+        },
+        {
+          "name": "integration.infrastructure",
+          "status": "passed"
+        },
+        {
+          "name": "integration.cli",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_01_simply_supported",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_02_overhanging_beam",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_03_point_and_uniform",
+          "status": "passed"
+        },
+        {
+          "name": "regression.history.sample_04_cantilever",
+          "status": "passed"
+        },
+        {
+          "name": "regression.local_reference.sample_04_cantilever",
+          "status": "passed"
+        },
+        {
+          "name": "integration.ocr.sample_04_cantilever",
+          "status": "passed"
+        }
+      ]
+    }
+  },
+  "scope": "Source, tests, documents, original samples/outputs, evidence and Git history. No Windows executable or SDK binaries."
+}

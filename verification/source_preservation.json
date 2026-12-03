@@ -1,0 +1,126 @@
+{
+  "files_checked": 30,
+  "all_unchanged": true,
+  "checks": [
+    {
+      "file": "ImageRecognition/samples/sample_01_simply_supported.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/samples/sample_02_overhanging_beam.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/samples/sample_03_point_and_uniform.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/samples/sample_04_cantilever.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/baseline/v0.8.3/README.md",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/baseline/v0.8.3/sample_01_simply_supported_model_draft.json",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/baseline/v0.8.3/sample_01_simply_supported_model_draft.png",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/baseline/v0.8.3/sample_02_overhanging_beam_model_draft.json",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/baseline/v0.8.3/sample_03_point_and_uniform_model_draft.json",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/baseline/v0.8.3/sample_04_cantilever_model_draft.json",
+      "unchanged": true
+    },
+    {
+      "file": "ImageRecognition/baseline/v0.8.3/sample_04_cantilever_model_draft.png",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/models/__init__.py",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/models/detection_postprocess.py",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/models/ocr_pipeline.py",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/models/ollama_client.py",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/models/paddle_text_detector.py",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/models/paddle_text_recognizer.py",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/prompts/internal_hinge_check.txt",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/prompts/ocr_extract.txt",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/prompts/structure_understanding.txt",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/config/config.json",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/config/config_v03.json",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/baseline/sample_01_simply_supported.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/baseline/sample_02_overhanging_beam.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/baseline/sample_03_point_and_uniform.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/baseline/sample_04_cantilever.jpg",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/internal_hinge/hinge_01_book065_pdf078.png",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/internal_hinge/hinge_02_book101_pdf114.png",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/internal_hinge/simple_hinge_03_book181_fig7_44f.png",
+      "unchanged": true
+    },
+    {
+      "file": "VLM_Test/test_images/internal_hinge/simple_hinge_05_nptel_example5_2.png",
+      "unchanged": true
+    }
+  ]
+}

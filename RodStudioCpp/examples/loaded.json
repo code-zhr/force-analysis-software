@@ -1,0 +1,52 @@
+{
+  "schema": "rod-studio",
+  "version": 3,
+  "name": "集中力与均布载荷示例",
+  "units": "m",
+  "forceUnits": "kN",
+  "nextNode": 3,
+  "nextMember": 2,
+  "nextLoad": 3,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N2",
+      "x": 6,
+      "y": 0,
+      "hinge": false,
+      "support": "roller"
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    }
+  ],
+  "loads": [
+    {
+      "id": "P1",
+      "type": "point",
+      "memberId": "M1",
+      "t": 0.39166666666666666,
+      "fx": 0,
+      "fy": -10
+    },
+    {
+      "id": "Q2",
+      "type": "uniform",
+      "memberId": "M1",
+      "start": 0.5,
+      "end": 1,
+      "qx": 0,
+      "qy": -2
+    }
+  ]
+}

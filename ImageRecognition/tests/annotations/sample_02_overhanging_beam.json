@@ -1,0 +1,84 @@
+{
+  "case_id": "sample_02_overhanging_beam",
+  "annotation_status": "provisional_visual_review_requires_owner_confirmation",
+  "source": "Original sample image; PROJECT_HANDOFF.md section 5; independently transcribed, not copied from machine model_draft",
+  "image_sha256": "af3d17f791233c4cf2a45d136537d4c1579b807c40f10c87187f42f64a3696b9",
+  "symbolic_positions_a": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "physical_units_known": false,
+  "continuity": "all internal segmentation points retain continuous-beam meaning; no internal hinge shown",
+  "expected": {
+    "nodes": [
+      {
+        "label": "A"
+      },
+      {
+        "label": "C"
+      },
+      {
+        "label": "D"
+      },
+      {
+        "label": "B"
+      }
+    ],
+    "members": [
+      {
+        "symbolic_length": "a"
+      },
+      {
+        "symbolic_length": "a"
+      },
+      {
+        "symbolic_length": "a"
+      }
+    ],
+    "supports": [
+      {
+        "type": "pinned_support_candidate",
+        "node_id": "N2"
+      },
+      {
+        "type": "roller_support_candidate",
+        "node_id": "N3"
+      }
+    ],
+    "loads": [
+      {
+        "kind": "distributed_load_candidate",
+        "direction": "down",
+        "moment_sense": "unknown",
+        "application_node_id": null,
+        "member_ids": [
+          "MB1"
+        ],
+        "magnitude_expression": "q"
+      },
+      {
+        "kind": "point_force_candidate",
+        "direction": "down",
+        "moment_sense": "unknown",
+        "application_node_id": "N4",
+        "member_ids": [
+          "MB3"
+        ],
+        "magnitude_expression": "q*a"
+      },
+      {
+        "kind": "couple_candidate",
+        "direction": "unknown",
+        "moment_sense": "clockwise_candidate",
+        "application_node_id": "N3",
+        "member_ids": [
+          "MB2",
+          "MB3"
+        ],
+        "magnitude_expression": "q*a^2"
+      }
+    ]
+  }
+}

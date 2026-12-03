@@ -1,0 +1,143 @@
+{
+  "historical_records_only": true,
+  "new_inference": false,
+  "total_regions": 76,
+  "unique_referenced_crop_paths": 12,
+  "per_image": [
+    {
+      "image": "sample_01_simply_supported",
+      "source_record": "results_v03\\20261202_000405_sample_01_simply_supported_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 5,
+        "confident_found": 4,
+        "review_found": 1,
+        "missed": 0,
+        "missed_tokens": [],
+        "recall": 1.0,
+        "confident_recall": 0.8
+      }
+    },
+    {
+      "image": "sample_02_overhanging_beam",
+      "source_record": "results_v03\\20261202_000405_sample_02_overhanging_beam_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 11,
+        "confident_found": 9,
+        "review_found": 2,
+        "missed": 0,
+        "missed_tokens": [],
+        "recall": 1.0,
+        "confident_recall": 0.8182
+      }
+    },
+    {
+      "image": "sample_03_point_and_uniform",
+      "source_record": "results_v03\\20261202_000405_sample_03_point_and_uniform_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 10,
+        "confident_found": 7,
+        "review_found": 1,
+        "missed": 2,
+        "missed_tokens": [
+          "C",
+          "D"
+        ],
+        "recall": 0.8,
+        "confident_recall": 0.7
+      }
+    },
+    {
+      "image": "sample_04_cantilever",
+      "source_record": "results_v03\\20261202_000405_sample_04_cantilever_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 7,
+        "confident_found": 5,
+        "review_found": 1,
+        "missed": 1,
+        "missed_tokens": [
+          "C"
+        ],
+        "recall": 0.8571,
+        "confident_recall": 0.7143
+      }
+    },
+    {
+      "image": "hinge_01_book065_pdf078",
+      "source_record": "results_v03\\20261202_000405_hinge_01_book065_pdf078_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 11,
+        "confident_found": 9,
+        "review_found": 1,
+        "missed": 1,
+        "missed_tokens": [
+          "q"
+        ],
+        "recall": 0.9091,
+        "confident_recall": 0.8182
+      }
+    },
+    {
+      "image": "hinge_02_book101_pdf114",
+      "source_record": "results_v03\\20261202_000405_hinge_02_book101_pdf114_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 9,
+        "confident_found": 5,
+        "review_found": 1,
+        "missed": 3,
+        "missed_tokens": [
+          "A",
+          "qa",
+          "q"
+        ],
+        "recall": 0.6667,
+        "confident_recall": 0.5556
+      }
+    },
+    {
+      "image": "simple_hinge_03_book181_fig7_44f",
+      "source_record": "results_v03\\20261202_000405_simple_hinge_03_book181_fig7_44f_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 9,
+        "confident_found": 7,
+        "review_found": 1,
+        "missed": 1,
+        "missed_tokens": [
+          "C"
+        ],
+        "recall": 0.8889,
+        "confident_recall": 0.7778
+      }
+    },
+    {
+      "image": "simple_hinge_05_nptel_example5_2",
+      "source_record": "results_v03\\20261202_000405_simple_hinge_05_nptel_example5_2_hybrid_ocr_v03.json",
+      "metrics": {
+        "metric_version": "0.3.1-exact-one-region-one-hit",
+        "gt_count": 7,
+        "confident_found": 3,
+        "review_found": 1,
+        "missed": 3,
+        "missed_tokens": [
+          "C",
+          "P",
+          "b"
+        ],
+        "recall": 0.5714,
+        "confident_recall": 0.4286
+      }
+    }
+  ],
+  "totals": {
+    "gt_count": 69,
+    "confident_found": 49,
+    "review_found": 9,
+    "missed": 11
+  }
+}

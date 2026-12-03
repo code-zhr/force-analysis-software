@@ -1,0 +1,67 @@
+{
+  "schema": "rod-studio",
+  "version": 1,
+  "name": "三铰刚架示例",
+  "units": "m",
+  "nextNode": 6,
+  "nextMember": 5,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N2",
+      "x": 0,
+      "y": 4,
+      "hinge": false,
+      "support": null
+    },
+    {
+      "id": "N3",
+      "x": 3,
+      "y": 4,
+      "hinge": true,
+      "support": null
+    },
+    {
+      "id": "N4",
+      "x": 6,
+      "y": 4,
+      "hinge": false,
+      "support": null
+    },
+    {
+      "id": "N5",
+      "x": 6,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    },
+    {
+      "id": "M2",
+      "a": "N2",
+      "b": "N3"
+    },
+    {
+      "id": "M3",
+      "a": "N3",
+      "b": "N4"
+    },
+    {
+      "id": "M4",
+      "a": "N4",
+      "b": "N5"
+    }
+  ]
+}

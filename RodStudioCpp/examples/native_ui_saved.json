@@ -1,0 +1,91 @@
+{
+  "schema": "rod-studio",
+  "version": 3,
+  "name": "三铰刚架示例",
+  "units": "m",
+  "forceUnits": "kN",
+  "nextNode": 7,
+  "nextMember": 6,
+  "nextLoad": 2,
+  "nodes": [
+    {
+      "id": "N1",
+      "x": 0,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N2",
+      "x": 0,
+      "y": 4,
+      "hinge": false,
+      "support": null
+    },
+    {
+      "id": "N3",
+      "x": 3,
+      "y": 4,
+      "hinge": true,
+      "support": null
+    },
+    {
+      "id": "N4",
+      "x": 6,
+      "y": 4,
+      "hinge": false,
+      "support": null
+    },
+    {
+      "id": "N5",
+      "x": 6,
+      "y": 0,
+      "hinge": false,
+      "support": "pin"
+    },
+    {
+      "id": "N6",
+      "x": 2,
+      "y": 5,
+      "hinge": false,
+      "support": null
+    }
+  ],
+  "members": [
+    {
+      "id": "M1",
+      "a": "N1",
+      "b": "N2"
+    },
+    {
+      "id": "M2",
+      "a": "N2",
+      "b": "N3"
+    },
+    {
+      "id": "M3",
+      "a": "N3",
+      "b": "N4"
+    },
+    {
+      "id": "M4",
+      "a": "N4",
+      "b": "N5"
+    },
+    {
+      "id": "M5",
+      "a": "N2",
+      "b": "N6"
+    }
+  ],
+  "loads": [
+    {
+      "id": "C1",
+      "type": "moment",
+      "memberId": "M5",
+      "t": 0.5000000050311999,
+      "mz": -12.5,
+      "splitSide": "start"
+    }
+  ]
+}

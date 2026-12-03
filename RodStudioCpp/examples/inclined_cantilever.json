@@ -1,0 +1,43 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": -10,
+            "id": "P1",
+            "nodeId": "N2",
+            "type": "point"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        }
+    ],
+    "name": "斜杆：3-4-5 悬臂受力",
+    "nextLoad": 2,
+    "nextMember": 2,
+    "nextNode": 3,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "fixed",
+            "supportDirection": "left",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N2",
+            "support": null,
+            "x": 3,
+            "y": 4
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 3
+}

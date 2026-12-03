@@ -1,0 +1,45 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+        {
+            "end": 1,
+            "id": "Q1",
+            "memberId": "M1",
+            "qx": 0,
+            "qy": -2,
+            "start": 0,
+            "type": "uniform"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        }
+    ],
+    "name": "斜杆：沿实际杆长的均布荷载",
+    "nextLoad": 2,
+    "nextMember": 2,
+    "nextNode": 3,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "fixed",
+            "supportDirection": "left",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N2",
+            "support": null,
+            "x": 3,
+            "y": 4
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 3
+}

@@ -1,0 +1,67 @@
+{
+  "case_id": "sample_01_simply_supported",
+  "annotation_status": "provisional_visual_review_requires_owner_confirmation",
+  "source": "Original sample image; PROJECT_HANDOFF.md section 5; independently transcribed, not copied from machine model_draft",
+  "image_sha256": "70dfa39f4801ccdd1b35377abf66048129e2b4382229e90856b8f2ce513ca9fa",
+  "symbolic_positions_a": [
+    0,
+    1,
+    4
+  ],
+  "physical_units_known": false,
+  "continuity": "all internal segmentation points retain continuous-beam meaning; no internal hinge shown",
+  "expected": {
+    "nodes": [
+      {
+        "label": ""
+      },
+      {
+        "label": ""
+      },
+      {
+        "label": ""
+      }
+    ],
+    "members": [
+      {
+        "symbolic_length": "a"
+      },
+      {
+        "symbolic_length": "3*a"
+      }
+    ],
+    "supports": [
+      {
+        "type": "pinned_support_candidate",
+        "node_id": "N1"
+      },
+      {
+        "type": "roller_support_candidate",
+        "node_id": "N3"
+      }
+    ],
+    "loads": [
+      {
+        "kind": "distributed_load_candidate",
+        "direction": "down",
+        "moment_sense": "unknown",
+        "application_node_id": null,
+        "member_ids": [
+          "MB2"
+        ],
+        "magnitude_expression": "q"
+      },
+      {
+        "kind": "couple_candidate",
+        "direction": "unknown",
+        "moment_sense": "counterclockwise_candidate",
+        "application_node_id": "N2",
+        "member_ids": [
+          "MB1",
+          "MB2"
+        ],
+        "magnitude_expression": "q*a^2"
+      }
+    ]
+  }
+}

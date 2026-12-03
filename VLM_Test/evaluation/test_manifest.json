@@ -1,0 +1,21 @@
+{
+  "project": "ImageRecognition VLM Test",
+  "version": "0.1",
+  "purpose": "比较本地视觉模型对结构力学教材图片中文字、公式和结构语义的识别能力",
+  "test_images": [
+    {"file": "test_images/baseline/sample_01_simply_supported.jpg", "group": "baseline", "description": "项目原有简支梁回归样本；用于通用文字/结构理解试测", "ground_truth_status": "沿用原项目样本，不在本测试包中重新声明完整真值"},
+    {"file": "test_images/baseline/sample_02_overhanging_beam.jpg", "group": "baseline", "description": "项目原有悬臂/外伸梁样本", "ground_truth_status": "沿用原项目样本，不在本测试包中重新声明完整真值"},
+    {"file": "test_images/baseline/sample_03_point_and_uniform.jpg", "group": "baseline", "description": "项目原有集中力与均布荷载样本；重点观察文字和荷载语义", "ground_truth_status": "沿用原项目样本，不在本测试包中重新声明完整真值"},
+    {"file": "test_images/baseline/sample_04_cantilever.jpg", "group": "baseline", "description": "项目原有悬臂梁样本；重点观察小字号和力偶表达式", "ground_truth_status": "沿用原项目样本，不在本测试包中重新声明完整真值"},
+    {"file": "test_images/internal_hinge/hinge_01_book065_pdf078.png", "group": "internal_hinge", "description": "工程力学图3-21(c)，三支座组合梁；C为内铰，A/B/D为外部支座", "expected_hinge_label": "C", "review_status": "用户已人工确认内铰位置"},
+    {"file": "test_images/internal_hinge/hinge_02_book101_pdf114.png", "group": "internal_hinge", "description": "工程力学图5-30(k)；C为内铰，A固定端、B滚动支座", "expected_hinge_label": "C", "review_status": "用户已人工确认内铰位置；与项目 extension_001 为同一原题，不作为独立样本计数"},
+    {"file": "test_images/internal_hinge/simple_hinge_03_book181_fig7_44f.png", "group": "internal_hinge", "description": "工程力学图7-44(f)；C为内铰，两端固定，附近有均布荷载和集中力", "expected_hinge_label": "C", "review_status": "用户已人工确认内铰位置"},
+    {"file": "test_images/internal_hinge/simple_hinge_05_nptel_example5_2.png", "group": "internal_hinge", "description": "NPTEL Figure 5.3(a)；C为内铰，P作用于C附近，原图分辨率较低", "expected_hinge_label": "C", "review_status": "用户已人工确认内铰位置"}
+  ],
+  "evaluation_cautions": [
+    "四张内铰图片中有一张与项目既有 extension_001 同题，统计独立样本时应去重。",
+    "用户确认的是四张图片中的内铰位置，不代表所有文字、尺寸、荷载和 YOLO 框均已验证。",
+    "22 张教材参考答案在原项目中标记为待核实，不应直接作为精确真值。",
+    "本测试程序保存模型原始回答和耗时；V0.1 不自动给出识别准确率，需人工核对后再统计。"
+  ]
+}

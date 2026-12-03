@@ -1,0 +1,46 @@
+Internal ctest changing into directory: /workspace/scratch/52e458cbc514/build-ir-baseline
+Test project /workspace/scratch/52e458cbc514/build-ir-baseline
+      Start  1: unit.model_builder_legacy
+ 1/20 Test  #1: unit.model_builder_legacy ................................   Passed    0.02 sec
+      Start  2: unit.model_contract
+ 2/20 Test  #2: unit.model_contract ......................................   Passed    0.02 sec
+      Start  3: unit.checks_active_in_release
+ 3/20 Test  #3: unit.checks_active_in_release ............................   Passed    0.01 sec
+      Start  4: unit.vision_contract
+ 4/20 Test  #4: unit.vision_contract .....................................   Passed    0.03 sec
+      Start  5: unit.quality_gate_contract
+ 5/20 Test  #5: unit.quality_gate_contract ...............................   Passed    0.17 sec
+      Start  6: integration.infrastructure
+ 6/20 Test  #6: integration.infrastructure ...............................   Passed    0.04 sec
+      Start  7: integration.cli
+ 7/20 Test  #7: integration.cli ..........................................   Passed    1.97 sec
+      Start  8: integration.gui_startup
+ 8/20 Test  #8: integration.gui_startup ..................................   Passed    0.61 sec
+      Start  9: regression.history.sample_01_simply_supported
+ 9/20 Test  #9: regression.history.sample_01_simply_supported ............   Passed    0.02 sec
+      Start 10: regression.local_reference.sample_01_simply_supported
+10/20 Test #10: regression.local_reference.sample_01_simply_supported ....   Passed    0.02 sec
+      Start 11: integration.ocr.sample_01_simply_supported
+11/20 Test #11: integration.ocr.sample_01_simply_supported ...............   Passed    0.44 sec
+      Start 12: regression.history.sample_02_overhanging_beam
+12/20 Test #12: regression.history.sample_02_overhanging_beam ............   Passed    0.02 sec
+      Start 13: regression.local_reference.sample_02_overhanging_beam
+13/20 Test #13: regression.local_reference.sample_02_overhanging_beam ....   Passed    0.02 sec
+      Start 14: integration.ocr.sample_02_overhanging_beam
+14/20 Test #14: integration.ocr.sample_02_overhanging_beam ...............   Passed    0.50 sec
+      Start 15: regression.history.sample_03_point_and_uniform
+15/20 Test #15: regression.history.sample_03_point_and_uniform ...........   Passed    0.02 sec
+      Start 16: regression.local_reference.sample_03_point_and_uniform
+16/20 Test #16: regression.local_reference.sample_03_point_and_uniform ...   Passed    0.02 sec
+      Start 17: integration.ocr.sample_03_point_and_uniform
+17/20 Test #17: integration.ocr.sample_03_point_and_uniform ..............   Passed    0.46 sec
+      Start 18: regression.history.sample_04_cantilever
+18/20 Test #18: regression.history.sample_04_cantilever ..................   Passed    0.03 sec
+      Start 19: regression.local_reference.sample_04_cantilever
+19/20 Test #19: regression.local_reference.sample_04_cantilever ..........   Passed    0.02 sec
+      Start 20: integration.ocr.sample_04_cantilever
+20/20 Test #20: integration.ocr.sample_04_cantilever .....................   Passed    0.37 sec
+
+100% tests passed, 0 tests failed out of 20
+
+Total Test time (real) =   4.82 sec

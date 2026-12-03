@@ -1,0 +1,44 @@
+{
+    "forceUnits": "kN",
+    "lengthParameter": "a",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": "-F",
+            "id": "P1",
+            "memberId": "M1",
+            "t": 0.5,
+            "type": "point"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        }
+    ],
+    "name": "符号杆长：4*a 梁受集中力 F",
+    "nextLoad": 2,
+    "nextMember": 2,
+    "nextNode": 3,
+    "nodes": [
+        {
+            "hinge": false,
+            "id": "N1",
+            "support": "pin",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": false,
+            "id": "N2",
+            "support": "roller",
+            "x": 4,
+            "y": 0
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 5
+}

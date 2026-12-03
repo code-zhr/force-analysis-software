@@ -1,0 +1,5 @@
+Python: 3.12.16 (/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3)
+  Pillow: 13.0.0
+  numpy: 2.3.5
+缺少 paddlepaddle；请先运行 setup.ps1 和 setup_detector.ps1。
+缺少 paddleocr；请先运行 setup.ps1 和 setup_detector.ps1。

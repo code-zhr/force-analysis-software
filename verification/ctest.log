@@ -1,0 +1,76 @@
+Internal ctest changing into directory: /workspace/scratch/52e458cbc514/build-suite
+Test project /workspace/scratch/52e458cbc514/build-suite
+      Start  1: suite.review_adapter
+ 1/35 Test  #1: suite.review_adapter .....................................   Passed    0.02 sec
+      Start  2: suite.v03_text_import
+ 2/35 Test  #2: suite.v03_text_import ....................................   Passed    0.03 sec
+      Start  3: suite.desktop_image_flow
+ 3/35 Test  #3: suite.desktop_image_flow .................................   Passed    0.64 sec
+      Start  4: unit.model_builder_legacy
+ 4/35 Test  #4: unit.model_builder_legacy ................................   Passed    0.02 sec
+      Start  5: unit.model_contract
+ 5/35 Test  #5: unit.model_contract ......................................   Passed    0.01 sec
+      Start  6: unit.checks_active_in_release
+ 6/35 Test  #6: unit.checks_active_in_release ............................   Passed    0.01 sec
+      Start  7: unit.vision_contract
+ 7/35 Test  #7: unit.vision_contract .....................................   Passed    0.03 sec
+      Start  8: unit.quality_gate_contract
+ 8/35 Test  #8: unit.quality_gate_contract ...............................   Passed    0.09 sec
+      Start  9: integration.infrastructure
+ 9/35 Test  #9: integration.infrastructure ...............................   Passed    0.03 sec
+      Start 10: integration.cli
+10/35 Test #10: integration.cli ..........................................   Passed    1.67 sec
+      Start 11: integration.gui_startup
+11/35 Test #11: integration.gui_startup ..................................   Passed    0.13 sec
+      Start 12: regression.history.sample_01_simply_supported
+12/35 Test #12: regression.history.sample_01_simply_supported ............   Passed    0.02 sec
+      Start 13: regression.local_reference.sample_01_simply_supported
+13/35 Test #13: regression.local_reference.sample_01_simply_supported ....   Passed    0.02 sec
+      Start 14: integration.ocr.sample_01_simply_supported
+14/35 Test #14: integration.ocr.sample_01_simply_supported ...............   Passed    0.40 sec
+      Start 15: regression.history.sample_02_overhanging_beam
+15/35 Test #15: regression.history.sample_02_overhanging_beam ............   Passed    0.02 sec
+      Start 16: regression.local_reference.sample_02_overhanging_beam
+16/35 Test #16: regression.local_reference.sample_02_overhanging_beam ....   Passed    0.02 sec
+      Start 17: integration.ocr.sample_02_overhanging_beam
+17/35 Test #17: integration.ocr.sample_02_overhanging_beam ...............   Passed    0.50 sec
+      Start 18: regression.history.sample_03_point_and_uniform
+18/35 Test #18: regression.history.sample_03_point_and_uniform ...........   Passed    0.02 sec
+      Start 19: regression.local_reference.sample_03_point_and_uniform
+19/35 Test #19: regression.local_reference.sample_03_point_and_uniform ...   Passed    0.02 sec
+      Start 20: integration.ocr.sample_03_point_and_uniform
+20/35 Test #20: integration.ocr.sample_03_point_and_uniform ..............   Passed    0.39 sec
+      Start 21: regression.history.sample_04_cantilever
+21/35 Test #21: regression.history.sample_04_cantilever ..................   Passed    0.02 sec
+      Start 22: regression.local_reference.sample_04_cantilever
+22/35 Test #22: regression.local_reference.sample_04_cantilever ..........   Passed    0.02 sec
+      Start 23: integration.ocr.sample_04_cantilever
+23/35 Test #23: integration.ocr.sample_04_cantilever .....................   Passed    0.42 sec
+      Start 24: model_tests
+24/35 Test #24: model_tests ..............................................   Passed    0.02 sec
+      Start 25: shear_tests
+25/35 Test #25: shear_tests ..............................................   Passed    0.01 sec
+      Start 26: structure_tests
+26/35 Test #26: structure_tests ..........................................   Passed    0.02 sec
+      Start 27: inclined_tests
+27/35 Test #27: inclined_tests ...........................................   Passed    0.02 sec
+      Start 28: moment_tests
+28/35 Test #28: moment_tests .............................................   Passed    0.01 sec
+      Start 29: symbolic_tests
+29/35 Test #29: symbolic_tests ...........................................   Passed    0.04 sec
+      Start 30: presentation_tests
+30/35 Test #30: presentation_tests .......................................   Passed    0.02 sec
+      Start 31: axial_tests
+31/35 Test #31: axial_tests ..............................................   Passed    0.01 sec
+      Start 32: editing_tests
+32/35 Test #32: editing_tests ............................................   Passed    0.01 sec
+      Start 33: freebody_tests
+33/35 Test #33: freebody_tests ...........................................   Passed    0.02 sec
+      Start 34: joint_tests
+34/35 Test #34: joint_tests ..............................................   Passed    0.02 sec
+      Start 35: group_tests
+35/35 Test #35: group_tests ..............................................   Passed    0.09 sec
+
+100% tests passed, 0 tests failed out of 35
+
+Total Test time (real) =   4.83 sec

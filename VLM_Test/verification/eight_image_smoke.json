@@ -1,0 +1,10 @@
+{
+  "simulation_only": true,
+  "real_model_inference": false,
+  "image_count": 8,
+  "failed_images": 0,
+  "unique_rgb_crops": 8,
+  "all_visualizations_written": true,
+  "archived_baselines_read": 8,
+  "exit_code": 0
+}

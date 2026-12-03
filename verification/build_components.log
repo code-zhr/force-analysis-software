@@ -1,0 +1,5 @@
+[1/5] Building CXX object RodStudioCpp/CMakeFiles/rodimageimport.dir/src/imageimportmodel.cpp.o
+[2/5] Linking CXX static library RodStudioCpp/librodimageimport.a
+[3/5] Linking CXX executable bin/image_adapter_tests
+[4/5] Linking CXX executable bin/image_gui_tests
+[5/5] Linking CXX executable bin/RodStudioCpp

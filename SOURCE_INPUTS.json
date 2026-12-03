@@ -1,0 +1,17 @@
+[
+  {
+    "name": "ImageRecognition_V0.8.4_Architecture_Baseline.zip",
+    "bytes": 1780854,
+    "sha256": "30849b9100046eaed81ec8e3b8dd209f564b563b5b1df83e9582706bbbb39bf0"
+  },
+  {
+    "name": "RodStudioCpp_v0.18.0_templates_snap_rectangle_source(1).zip",
+    "bytes": 289715,
+    "sha256": "c272df3b7483d33e839228f9ee2894176a0c74803e99b4e895b57ec557ad2056"
+  },
+  {
+    "name": "VLM_Test_V03_1_Checked_Source.zip",
+    "bytes": 3161333,
+    "sha256": "7fd0e3b53c55287f0390e1b2faaa03ad787b55ed65aa24aee86d59135ca8db34"
+  }
+]

@@ -1,0 +1,76 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": -10,
+            "id": "P1",
+            "nodeId": "N4",
+            "type": "point"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        },
+        {
+            "a": "N2",
+            "b": "N3",
+            "id": "M2"
+        },
+        {
+            "a": "N3",
+            "b": "N1",
+            "id": "M3"
+        },
+        {
+            "a": "N3",
+            "b": "N4",
+            "id": "M4"
+        },
+        {
+            "a": "N4",
+            "b": "N2",
+            "id": "M5"
+        }
+    ],
+    "name": "等边三角形拼接 · 四节点平行四边形",
+    "nextLoad": 2,
+    "nextMember": 6,
+    "nextNode": 5,
+    "nodes": [
+        {
+            "hinge": true,
+            "id": "N1",
+            "support": "pin",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": true,
+            "id": "N2",
+            "support": "roller",
+            "x": 4,
+            "y": 0
+        },
+        {
+            "hinge": true,
+            "id": "N3",
+            "support": null,
+            "x": 2,
+            "y": 3.4641016151377544
+        },
+        {
+            "hinge": true,
+            "id": "N4",
+            "support": null,
+            "x": 6,
+            "y": 3.4641016151377544
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 7
+}

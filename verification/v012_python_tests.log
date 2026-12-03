@@ -1,0 +1,49 @@
+test_distinct_kept (test_detection_postprocess.DedupeTest.test_distinct_kept) ... ok
+test_duplicate_removed_keeps_higher_score (test_detection_postprocess.DedupeTest.test_duplicate_removed_keeps_higher_score) ... ok
+test_disjoint_is_zero (test_detection_postprocess.IoUTest.test_disjoint_is_zero) ... ok
+test_identical_is_one (test_detection_postprocess.IoUTest.test_identical_is_one) ... ok
+test_continuous_beam_line_not_split (test_detection_postprocess.SplitWideBoxesTest.test_continuous_beam_line_not_split) ... ok
+test_narrow_box_not_split (test_detection_postprocess.SplitWideBoxesTest.test_narrow_box_not_split) ... ok
+test_wide_box_splits_into_two (test_detection_postprocess.SplitWideBoxesTest.test_wide_box_splits_into_two) ... ok
+test_detect_with_mocked_paddle_result (test_detector_adapter.DetectorAdapterTest.test_detect_with_mocked_paddle_result) ... ok
+test_crop_and_overlay (test_detector_helpers.DetectionHelpersTest.test_crop_and_overlay) ... ok
+test_normalize_polygon_to_1000 (test_detector_helpers.DetectionHelpersTest.test_normalize_polygon_to_1000) ... ok
+test_miss (test_evaluate.EvaluateTest.test_miss) ... ok
+test_multiset_three_a (test_evaluate.EvaluateTest.test_multiset_three_a) ... ok
+test_review_found_via_paddle_raw (test_evaluate.EvaluateTest.test_review_found_via_paddle_raw) ... ok
+test_fullwidth (test_evaluate.NormalizeTest.test_fullwidth) ... ok
+test_superscript_and_spaces (test_evaluate.NormalizeTest.test_superscript_and_spaces) ... ok
+test_check_returns_nonzero_for_missing_runtime (test_single_image_bridge.SingleImageBridgeTests.test_check_returns_nonzero_for_missing_runtime) ... ok
+test_input_cannot_be_overwritten (test_single_image_bridge.SingleImageBridgeTests.test_input_cannot_be_overwritten) ... ok
+test_per_region_backend_errors_are_not_success (test_single_image_bridge.SingleImageBridgeTests.test_per_region_backend_errors_are_not_success) ... ok
+test_remote_endpoint_is_rejected (test_single_image_bridge.SingleImageBridgeTests.test_remote_endpoint_is_rejected) ... ok
+test_single_image_hash_and_atomic_json (test_single_image_bridge.SingleImageBridgeTests.test_single_image_hash_and_atomic_json) ... ok
+test_ambiguous_regions_use_one_to_one_matching (test_v03_runtime_regressions.EvaluationRegressionTest.test_ambiguous_regions_use_one_to_one_matching) ... ok
+test_fullwidth_whitespace_and_minus_equivalents (test_v03_runtime_regressions.EvaluationRegressionTest.test_fullwidth_whitespace_and_minus_equivalents) ... ok
+test_physical_text_differences_are_not_normalized_away (test_v03_runtime_regressions.EvaluationRegressionTest.test_physical_text_differences_are_not_normalized_away) ... ok
+test_review_candidates_cannot_count_as_two_regions (test_v03_runtime_regressions.EvaluationRegressionTest.test_review_candidates_cannot_count_as_two_regions) ... ok
+test_backend_failures_are_not_reported_as_no_text (test_v03_runtime_regressions.PipelineRegressionTest.test_backend_failures_are_not_reported_as_no_text) ... ok
+test_configured_math_marker_triggers_cross_check (test_v03_runtime_regressions.PipelineRegressionTest.test_configured_math_marker_triggers_cross_check) ... ok
+test_distinct_images_keep_distinct_crops (test_v03_runtime_regressions.PipelineRegressionTest.test_distinct_images_keep_distinct_crops) ... ok
+test_graphic_disagreement_requires_review (test_v03_runtime_regressions.PipelineRegressionTest.test_graphic_disagreement_requires_review) ... ok
+test_invalid_config_is_reported (test_v03_runtime_regressions.PipelineRegressionTest.test_invalid_config_is_reported) ... ok
+test_no_qwen_does_not_accept_uncertain_or_empty_text (test_v03_runtime_regressions.PipelineRegressionTest.test_no_qwen_does_not_accept_uncertain_or_empty_text) ... ok
+test_numpy_detection_result_is_supported (test_v03_runtime_regressions.PipelineRegressionTest.test_numpy_detection_result_is_supported) ... ok
+test_overlay_displays_v03_cleaned_text (test_v03_runtime_regressions.PipelineRegressionTest.test_overlay_displays_v03_cleaned_text) ... ok
+test_primary_backend_failure_with_qwen_disabled_is_error (test_v03_runtime_regressions.PipelineRegressionTest.test_primary_backend_failure_with_qwen_disabled_is_error) ... ok
+test_raw_qwen_answer_is_retained (test_v03_runtime_regressions.PipelineRegressionTest.test_raw_qwen_answer_is_retained) ... ok
+test_recognizer_reports_unparseable_result (test_v03_runtime_regressions.PipelineRegressionTest.test_recognizer_reports_unparseable_result) ... ok
+test_signed_text_is_preserved (test_v03_runtime_regressions.PipelineRegressionTest.test_signed_text_is_preserved) ... ok
+test_split_preserves_rightmost_ink_column (test_v03_runtime_regressions.PipelineRegressionTest.test_split_preserves_rightmost_ink_column) ... ok
+test_upscaled_coordinates_and_temp_cleanup (test_v03_runtime_regressions.PipelineRegressionTest.test_upscaled_coordinates_and_temp_cleanup) ... ok
+test_windows_bom_config_is_readable (test_v03_runtime_regressions.PipelineRegressionTest.test_windows_bom_config_is_readable) ... ok
+test_check_mode_does_not_create_results_or_run_ocr (test_v03_runtime_regressions.RunnerRegressionTest.test_check_mode_does_not_create_results_or_run_ocr) ... ok
+test_environment_failure_has_nonzero_exit (test_v03_runtime_regressions.RunnerRegressionTest.test_environment_failure_has_nonzero_exit) ... ok
+test_image_failure_has_nonzero_exit_and_report (test_v03_runtime_regressions.RunnerRegressionTest.test_image_failure_has_nonzero_exit_and_report) ... ok
+test_packaged_windows_baseline_is_read_without_extraction (test_v03_runtime_regressions.RunnerRegressionTest.test_packaged_windows_baseline_is_read_without_extraction) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.070s
+
+OK
+PASS: version, model listing, image payload, chat response parsing

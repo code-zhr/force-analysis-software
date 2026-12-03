@@ -1,0 +1,40 @@
+cmake_minimum_required(VERSION 3.20)
+project(RodStudio VERSION 0.1.3 LANGUAGES CXX)
+include(CTest)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_RUNTIME_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/bin")
+
+option(RODSTUDIO_ENABLE_IMAGE_IMPORT "Build the image-recognition edition" ON)
+
+if(RODSTUDIO_ENABLE_IMAGE_IMPORT)
+    if(NOT EXISTS "${CMAKE_CURRENT_SOURCE_DIR}/ImageRecognition/CMakeLists.txt")
+        message(FATAL_ERROR "Image recognition was enabled, but the ImageRecognition source folder is missing.")
+    endif()
+    add_subdirectory(ImageRecognition)
+endif()
+
+add_subdirectory(RodStudioCpp)
+
+if(RODSTUDIO_ENABLE_IMAGE_IMPORT)
+    target_compile_definitions(rodimageimport PRIVATE RODSTUDIO_SUITE_ROOT="${CMAKE_CURRENT_SOURCE_DIR}")
+    add_dependencies(RodStudioCpp recognition_cli)
+
+    if(BUILD_TESTING)
+        add_executable(image_adapter_tests tests/image_adapter_tests.cpp)
+        target_link_libraries(image_adapter_tests PRIVATE rodimageimport)
+        add_test(NAME suite.review_adapter COMMAND image_adapter_tests "${CMAKE_CURRENT_SOURCE_DIR}")
+
+        add_executable(v03_import_tests tests/v03_import_tests.cpp)
+        target_link_libraries(v03_import_tests PRIVATE recognition_core)
+        add_test(NAME suite.v03_text_import COMMAND v03_import_tests)
+
+        add_executable(image_gui_tests tests/image_gui_tests.cpp)
+        target_link_libraries(image_gui_tests PRIVATE rodimageimport)
+        add_dependencies(image_gui_tests recognition_cli)
+        add_test(NAME suite.desktop_image_flow COMMAND image_gui_tests "${CMAKE_CURRENT_SOURCE_DIR}" "$<TARGET_FILE:recognition_cli>")
+        set_tests_properties(suite.desktop_image_flow PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen" TIMEOUT 90)
+    endif()
+else()
+    message(STATUS "Building RodStudio core edition: image import and OCR components are excluded.")
+endif()

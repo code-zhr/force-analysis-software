@@ -1,0 +1,59 @@
+{
+    "forceUnits": "kN",
+    "loads": [
+        {
+            "fx": 0,
+            "fy": -10,
+            "id": "P1",
+            "nodeId": "N3",
+            "type": "point"
+        }
+    ],
+    "members": [
+        {
+            "a": "N1",
+            "b": "N2",
+            "id": "M1"
+        },
+        {
+            "a": "N2",
+            "b": "N3",
+            "id": "M2"
+        },
+        {
+            "a": "N3",
+            "b": "N1",
+            "id": "M3"
+        }
+    ],
+    "name": "三角形铰接结构：顶点受力",
+    "nextLoad": 2,
+    "nextMember": 4,
+    "nextNode": 4,
+    "nodes": [
+        {
+            "hinge": true,
+            "id": "N1",
+            "support": "pin",
+            "x": 0,
+            "y": 0
+        },
+        {
+            "hinge": true,
+            "id": "N2",
+            "support": "roller",
+            "x": 6,
+            "y": 0
+        },
+        {
+            "hinge": true,
+            "id": "N3",
+            "support": null,
+            "x": 3,
+            "y": 4
+        }
+    ],
+    "schema": "rod-studio",
+    "units": "m",
+    "version": 3
+}
